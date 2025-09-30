@@ -1,0 +1,1221 @@
+Order ID,Order Date,Region,Product,Category,Units Sold,Unit Price,Revenue,Salesperson,Customer Name
+ORD2000,27-04-2024,NORTH,Desk ,Electronics,10,100,,Bob,Alice W.
+ORD2001,,east ,,ELECTRONICS,5,,,David,michael B.
+ORD2002,14-03-2024,east ,Printer,office supplies,,1500,,Alice,john doe
+ORD2003,18-02-2024,south ,Laptop,Furniture,10,500,,David,John Doe
+ORD2004,07-05-2024,EAST,Desk ,ELECTRONICS,1,500,,,john doe
+ORD2005,28-03-2024,south ,Desk,ELECTRONICS,2,,,bob,michael B.
+ORD2006,19-02-2024,South,Desk,furniture,10,100,,Eve,Eve T.
+ORD2007,22-03-2024,NORTH,Chair,Electronics,5,one hundred,,Alice,michael B.
+ORD2008,15-01-2024,EAST,Pen,Electronics,ten,250,,Alice,jane smith
+ORD2009,07-03-2024,east ,Notebook,ELECTRONICS,,1200,,,Alice W.
+ORD2010,11-02-2024,South,Notebook,office supplies,5,,,bob,jane smith
+ORD2011,17-03-2024,EAST,Printer,Electronics,1,100,,Eve,Alice W.
+ORD2012,19-04-2024,east ,Chair,ELECTRONICS,10,,,David,michael B.
+ORD2013,11-02-2024,North,Laptop,Furniture,5,one hundred,,Bob,Michael B.
+ORD2014,27-02-2024,NORTH,Printer,Office Supplies,,,,,Alice W.
+ORD2015,15-02-2024,South,Notebook,Office Supplies,,500,,David,jane smith
+ORD2016,04-03-2024,South,Monitor,Electronics,2,250,,Alice,michael B.
+ORD2017,20-05-2024,West,Desk ,Furniture,,,,David,Michael B.
+ORD2018,28-06-2024,North,Monitor,office supplies,10,one hundred,,Bob,jane smith
+ORD2019,17-05-2024,south ,Chair,office supplies,20,500,,Bob,Eve T.
+ORD2020,20-06-2024,North,Desk,Electronics,20,250,,Bob,Michael B.
+ORD2021,31-05-2024,West,Pen,ELECTRONICS,20,,,Eve,Michael B.
+ORD2022,06-04-2024,South,Desk,Electronics,2,,,David,Eve T.
+ORD2023,14-03-2024,North,Notebook,Office Supplies,5,1500,,,jane smith
+ORD2024,11-01-2024,east ,Pen,Electronics,,1200,,David,Eve T.
+ORD2025,19-01-2024,South,Chair,Furniture,,,,,john doe
+ORD2026,03-06-2024,EAST,Pen,furniture,10,,,,Alice W.
+ORD2027,23-05-2024,North,Monitor ,office supplies,ten,,,Alice,Alice W.
+ORD2028,05-02-2024,North,Chair,furniture,10,,,bob,Eve T.
+ORD2029,13-03-2024,NORTH,Printer,Furniture,1,1200,,,Alice W.
+ORD2030,21-03-2024,North,Monitor,Furniture,,1500,,Eve,john doe
+ORD2031,01-02-2024,North,Laptop,Office Supplies,2,one hundred,,Alice,michael B.
+ORD2032,12-02-2024,NORTH,Monitor,furniture,20,500,,,john doe
+ORD2033,03-03-2024,North,Laptop,furniture,,1200,,bob,john doe
+ORD2034,12-04-2024,NORTH,Monitor,ELECTRONICS,ten,,,,Eve T.
+ORD2035,23-01-2024,NORTH,Laptop,Electronics,,one hundred,,Bob,Alice W.
+ORD2036,09-04-2024,NORTH,Printer,furniture,10,1500,,bob,jane smith
+ORD2037,20-03-2024,NORTH,Monitor ,office supplies,10,1500,,,Alice W.
+ORD2038,29-02-2024,south ,Printer,Office Supplies,5,one hundred,,Eve,john doe
+ORD2039,,NORTH,,furniture,,,,David,michael B.
+ORD2040,24-01-2024,south ,Monitor,furniture,2,one hundred,,David,john doe
+ORD2041,10-05-2024,South,Monitor ,office supplies,1,1200,,,Michael B.
+ORD2042,06-02-2024,South,Monitor ,office supplies,20,one hundred,,bob,Michael B.
+ORD2043,25-04-2024,south ,Notebook,ELECTRONICS,1,1200,,Eve,Alice W.
+ORD2044,22-05-2024,NORTH,Monitor ,office supplies,ten,1200,,Bob,Alice W.
+ORD2045,18-02-2024,West,Pen,furniture,1,250,,Bob,michael B.
+ORD2046,14-02-2024,North,Notebook,Furniture,20,,,David,john doe
+ORD2047,28-05-2024,EAST,Laptop,Office Supplies,1,250,,David,michael B.
+ORD2048,22-06-2024,east ,Printer,Electronics,10,,,,Michael B.
+ORD2049,16-06-2024,South,Laptop,Electronics,1,1200,,Bob,John Doe
+ORD2050,26-03-2024,South,Desk ,Furniture,ten,250,,bob,Michael B.
+ORD2051,24-05-2024,North,Chair,ELECTRONICS,,500,,David,Eve T.
+ORD2052,28-06-2024,south ,Printer,office supplies,1,1200,,Charlie,jane smith
+ORD2053,25-02-2024,North,Pen,Furniture,ten,,,,Eve T.
+ORD2054,13-02-2024,South,Notebook,Furniture,1,1500,,,jane smith
+ORD2055,23-04-2024,South,Pen,Electronics,10,,,bob,Michael B.
+ORD2056,21-02-2024,South,Laptop,ELECTRONICS,,1500,,bob,Alice W.
+ORD2057,11-02-2024,North,Pen,ELECTRONICS,,,,Bob,John Doe
+ORD2058,16-06-2024,West,Notebook,office supplies,ten,500,,Bob,Alice W.
+ORD2059,27-02-2024,South,Desk ,office supplies,,500,,Eve,john doe
+ORD2060,10-01-2024,NORTH,Desk,furniture,ten,100,,bob,jane smith
+ORD2061,30-01-2024,NORTH,Pen,furniture,ten,250,,,jane smith
+ORD2062,18-05-2024,east ,Pen,office supplies,2,one hundred,,David,John Doe
+ORD2063,25-01-2024,West,Printer,office supplies,10,one hundred,,Alice,michael B.
+ORD2064,26-05-2024,North,Desk,furniture,1,100,,Bob,Alice W.
+ORD2065,02-04-2024,east ,Chair,Furniture,2,100,,,jane smith
+ORD2066,22-06-2024,North,Desk ,office supplies,20,1500,,Charlie,john doe
+ORD2067,03-06-2024,east ,Notebook,office supplies,2,,,Charlie,Eve T.
+ORD2068,10-06-2024,east ,Monitor,ELECTRONICS,10,one hundred,,,john doe
+ORD2069,18-06-2024,North,Pen,Office Supplies,1,1500,,Charlie,Alice W.
+ORD2070,,south ,,Furniture,20,one hundred,,David,Michael B.
+ORD2071,10-02-2024,West,Monitor ,Furniture,20,1500,,Charlie,Eve T.
+ORD2072,04-05-2024,North,Monitor ,Office Supplies,5,,,David,john doe
+ORD2073,15-05-2024,West,Chair,furniture,,,,Charlie,michael B.
+ORD2074,19-02-2024,NORTH,Desk,office supplies,5,one hundred,,bob,Eve T.
+ORD2075,31-03-2024,NORTH,Monitor ,office supplies,20,500,,,Eve T.
+ORD2076,17-05-2024,east ,Monitor,Furniture,,one hundred,,Alice,John Doe
+ORD2077,18-04-2024,east ,Desk,office supplies,2,250,,,michael B.
+ORD2078,06-02-2024,south ,Monitor,Furniture,,500,,bob,Alice W.
+ORD2079,22-05-2024,east ,Chair,Furniture,ten,,,Alice,michael B.
+ORD2080,06-02-2024,North,Notebook,Electronics,5,250,,Eve,Michael B.
+ORD2081,01-02-2024,EAST,Pen,Furniture,10,1500,,David,Michael B.
+ORD2082,02-03-2024,east ,Notebook,ELECTRONICS,5,one hundred,,David,jane smith
+ORD2083,25-03-2024,West,Desk ,Furniture,ten,1500,,Alice,michael B.
+ORD2084,08-01-2024,South,Monitor,office supplies,,500,,bob,john doe
+ORD2085,01-01-2024,South,Monitor,Electronics,10,250,,David,Michael B.
+ORD2086,06-03-2024,EAST,Desk,Electronics,,,,Charlie,Michael B.
+ORD2087,09-06-2024,EAST,Chair,Office Supplies,1,500,,Eve,john doe
+ORD2088,22-01-2024,West,Monitor ,ELECTRONICS,,,,bob,Alice W.
+ORD2089,17-02-2024,east ,Chair,ELECTRONICS,ten,500,,David,michael B.
+ORD2090,12-01-2024,EAST,Desk,office supplies,,,,Alice,jane smith
+ORD2091,17-03-2024,West,Notebook,office supplies,10,250,,Eve,jane smith
+ORD2092,07-04-2024,EAST,Desk,office supplies,20,500,,bob,michael B.
+ORD2093,15-02-2024,south ,Desk ,ELECTRONICS,5,250,,bob,John Doe
+ORD2094,18-06-2024,West,Monitor,furniture,20,1500,,Alice,Michael B.
+ORD2095,11-02-2024,east ,Printer,furniture,ten,,,David,Alice W.
+ORD2096,07-05-2024,West,Laptop,Office Supplies,5,1200,,Charlie,jane smith
+ORD2097,,south ,,Furniture,,100,,David,John Doe
+ORD2098,03-06-2024,south ,Notebook,ELECTRONICS,,1500,,bob,Alice W.
+ORD2099,24-05-2024,West,Notebook,Furniture,2,250,,David,Alice W.
+ORD2100,25-05-2024,West,Printer,Office Supplies,,,,Eve,michael B.
+ORD2101,12-04-2024,east ,Printer,Electronics,1,1200,,Charlie,Michael B.
+ORD2102,22-04-2024,South,Desk ,Electronics,,250,,,jane smith
+ORD2103,17-02-2024,EAST,Printer,furniture,5,1500,,Alice,John Doe
+ORD2104,09-03-2024,NORTH,Monitor,Furniture,5,100,,Alice,michael B.
+ORD2105,04-03-2024,North,Desk,Furniture,,,,bob,Michael B.
+ORD2106,27-02-2024,east ,Pen,ELECTRONICS,10,500,,Alice,michael B.
+ORD2107,04-04-2024,South,Desk ,Office Supplies,20,1500,,Alice,John Doe
+ORD2108,18-06-2024,South,Chair,Office Supplies,,1500,,Eve,john doe
+ORD2109,04-02-2024,South,Monitor,Furniture,10,250,,Bob,john doe
+ORD2110,23-01-2024,NORTH,Monitor,ELECTRONICS,ten,500,,Bob,jane smith
+ORD2111,12-04-2024,West,Monitor,Furniture,1,100,,Eve,jane smith
+ORD2112,21-04-2024,North,Monitor ,ELECTRONICS,ten,500,,Alice,michael B.
+ORD2113,18-05-2024,South,Laptop,Furniture,20,one hundred,,bob,Alice W.
+ORD2114,27-05-2024,south ,Chair,Furniture,1,250,,Eve,Michael B.
+ORD2115,12-02-2024,south ,Monitor ,furniture,ten,one hundred,,,john doe
+ORD2116,22-06-2024,EAST,Notebook,office supplies,,100,,Alice,Eve T.
+ORD2117,20-01-2024,NORTH,Notebook,office supplies,ten,1500,,Eve,michael B.
+ORD2118,23-02-2024,West,Printer,Electronics,20,one hundred,,bob,Alice W.
+ORD2119,30-01-2024,EAST,Monitor,Electronics,5,250,,bob,Eve T.
+ORD2120,11-03-2024,EAST,Laptop,furniture,ten,1200,,Charlie,Alice W.
+ORD2121,09-02-2024,South,Desk ,Electronics,10,100,,Eve,Eve T.
+ORD2122,13-02-2024,North,Pen,Office Supplies,2,,,Charlie,Michael B.
+ORD2123,18-05-2024,West,Monitor,Furniture,20,100,,Alice,john doe
+ORD2124,03-05-2024,NORTH,Desk,Office Supplies,10,1200,,Eve,Michael B.
+ORD2125,08-06-2024,south ,Desk,Furniture,20,100,,bob,michael B.
+ORD2126,21-06-2024,West,Chair,Office Supplies,,1200,,Alice,john doe
+ORD2127,06-01-2024,West,Desk ,office supplies,,one hundred,,Bob,Michael B.
+ORD2128,16-06-2024,east ,Desk,furniture,,500,,,john doe
+ORD2129,28-03-2024,North,Monitor ,ELECTRONICS,2,1500,,Bob,john doe
+ORD2130,15-01-2024,NORTH,Laptop,ELECTRONICS,20,one hundred,,Eve,jane smith
+ORD2131,26-01-2024,NORTH,Notebook,ELECTRONICS,ten,500,,Eve,michael B.
+ORD2132,27-06-2024,east ,Chair,Electronics,,1200,,Eve,michael B.
+ORD2133,29-02-2024,south ,Chair,Furniture,ten,250,,Bob,Eve T.
+ORD2134,31-03-2024,West,Printer,Electronics,,,,,michael B.
+ORD2135,04-06-2024,South,Pen,furniture,,1200,,David,John Doe
+ORD2136,21-05-2024,east ,Chair,Furniture,,250,,David,Alice W.
+ORD2137,29-02-2024,south ,Monitor,Office Supplies,5,100,,Eve,Michael B.
+ORD2138,12-06-2024,south ,Desk ,furniture,2,1500,,bob,john doe
+ORD2139,08-02-2024,North,Pen,Furniture,10,,,,john doe
+ORD2140,24-02-2024,south ,Notebook,Furniture,10,100,,Eve,michael B.
+ORD2141,13-02-2024,West,Desk ,Electronics,10,,,Alice,Alice W.
+ORD2142,25-03-2024,South,Desk ,office supplies,20,500,,Eve,Alice W.
+ORD2143,11-03-2024,NORTH,Notebook,Office Supplies,1,100,,Eve,Michael B.
+ORD2144,06-01-2024,West,Monitor,office supplies,,100,,,Eve T.
+ORD2145,10-01-2024,EAST,Desk,ELECTRONICS,,500,,David,Alice W.
+ORD2146,02-06-2024,North,Monitor ,furniture,10,100,,Eve,Eve T.
+ORD2147,,east ,,furniture,,500,,,Michael B.
+ORD2148,23-06-2024,North,Chair,Office Supplies,2,100,,Charlie,jane smith
+ORD2149,14-04-2024,east ,Monitor,furniture,10,1500,,,jane smith
+ORD2150,26-05-2024,South,Desk ,Office Supplies,ten,250,,David,Eve T.
+ORD2151,25-03-2024,south ,Desk,Electronics,,one hundred,,,Eve T.
+ORD2152,27-03-2024,NORTH,Desk,Office Supplies,,1200,,Eve,Eve T.
+ORD2153,23-03-2024,NORTH,Monitor ,Electronics,ten,1200,,,John Doe
+ORD2154,15-02-2024,EAST,Laptop,Electronics,5,,,Eve,John Doe
+ORD2155,04-04-2024,NORTH,Monitor,ELECTRONICS,5,,,David,john doe
+ORD2156,07-05-2024,West,Printer,Furniture,ten,1200,,bob,Alice W.
+ORD2157,24-03-2024,South,Chair,ELECTRONICS,,one hundred,,,john doe
+ORD2158,27-01-2024,NORTH,Chair,furniture,1,1200,,Eve,michael B.
+ORD2159,14-03-2024,east ,Monitor ,Office Supplies,10,1500,,Bob,John Doe
+ORD2160,17-02-2024,North,Pen,Office Supplies,,1200,,Bob,Eve T.
+ORD2161,15-02-2024,east ,Notebook,office supplies,,250,,Alice,John Doe
+ORD2162,24-04-2024,NORTH,Desk,furniture,20,500,,Alice,Eve T.
+ORD2163,30-01-2024,North,Monitor,ELECTRONICS,1,1500,,,Michael B.
+ORD2164,08-04-2024,NORTH,Printer,Office Supplies,1,,,Alice,michael B.
+ORD2165,21-04-2024,NORTH,Monitor,office supplies,,one hundred,,David,Michael B.
+ORD2166,12-01-2024,EAST,Monitor,Electronics,2,100,,Alice,michael B.
+ORD2167,15-01-2024,West,Chair,Electronics,,,,,Eve T.
+ORD2168,11-03-2024,south ,Desk,Furniture,,500,,Eve,Alice W.
+ORD2169,03-05-2024,West,Desk ,Electronics,,100,,,michael B.
+ORD2170,15-02-2024,NORTH,Desk ,Office Supplies,5,100,,Charlie,jane smith
+ORD2171,10-03-2024,east ,Monitor ,Furniture,2,1200,,bob,john doe
+ORD2172,15-05-2024,West,Printer,Electronics,ten,1500,,Eve,michael B.
+ORD2173,14-01-2024,south ,Monitor ,Office Supplies,,one hundred,,Eve,John Doe
+ORD2174,01-03-2024,South,Monitor ,office supplies,20,one hundred,,Charlie,John Doe
+ORD2175,14-01-2024,West,Desk ,Electronics,20,250,,,michael B.
+ORD2176,25-05-2024,NORTH,Printer,furniture,,100,,bob,jane smith
+ORD2177,08-03-2024,east ,Monitor ,Electronics,10,,,Charlie,John Doe
+ORD2178,03-04-2024,south ,Desk ,furniture,1,100,,Charlie,Alice W.
+ORD2179,04-02-2024,NORTH,Pen,Office Supplies,5,500,,Bob,michael B.
+ORD2180,29-03-2024,South,Monitor ,furniture,5,one hundred,,Alice,John Doe
+ORD2181,27-04-2024,EAST,Monitor ,Electronics,2,1200,,,Michael B.
+ORD2182,13-05-2024,NORTH,Monitor,office supplies,1,500,,Eve,John Doe
+ORD2183,13-02-2024,North,Notebook,office supplies,5,500,,Bob,Michael B.
+ORD2184,19-02-2024,South,Laptop,Electronics,20,500,,Charlie,Alice W.
+ORD2185,29-03-2024,east ,Monitor,Electronics,2,500,,,jane smith
+ORD2186,24-05-2024,West,Printer,Electronics,ten,one hundred,,Eve,jane smith
+ORD2187,14-06-2024,South,Chair,Furniture,1,100,,Alice,jane smith
+ORD2188,26-01-2024,south ,Chair,ELECTRONICS,,,,bob,john doe
+ORD2189,02-02-2024,east ,Monitor,Furniture,,,,Eve,Alice W.
+ORD2190,19-02-2024,West,Monitor,furniture,2,100,,Charlie,John Doe
+ORD2191,16-04-2024,EAST,Laptop,furniture,5,1500,,Charlie,michael B.
+ORD2192,14-05-2024,South,Monitor,Electronics,,100,,bob,john doe
+ORD2193,24-06-2024,south ,Pen,ELECTRONICS,ten,,,David,Alice W.
+ORD2194,02-03-2024,North,Notebook,office supplies,1,,,Charlie,Michael B.
+ORD2195,20-06-2024,EAST,Chair,office supplies,ten,,,Charlie,John Doe
+ORD2196,20-03-2024,North,Chair,Electronics,,,,David,jane smith
+ORD2197,01-04-2024,North,Laptop,office supplies,,500,,Eve,jane smith
+ORD2198,06-04-2024,North,Laptop,Furniture,ten,1200,,,john doe
+ORD2199,24-02-2024,EAST,Pen,Furniture,ten,,,Charlie,Michael B.
+ORD2200,11-02-2024,South,Desk ,office supplies,1,1200,,Alice,john doe
+ORD2201,10-02-2024,south ,Notebook,Furniture,10,250,,Bob,michael B.
+ORD2202,18-01-2024,EAST,Printer,ELECTRONICS,,1500,,Alice,John Doe
+ORD2203,30-06-2024,South,Desk ,furniture,1,500,,bob,John Doe
+ORD2204,21-02-2024,east ,Printer,Furniture,,,,,Eve T.
+ORD2205,29-02-2024,South,Monitor ,office supplies,,1500,,bob,jane smith
+ORD2206,06-04-2024,West,Notebook,ELECTRONICS,20,250,,bob,jane smith
+ORD2207,29-06-2024,EAST,Monitor ,furniture,,100,,David,John Doe
+ORD2208,03-01-2024,east ,Monitor,office supplies,,,,bob,john doe
+ORD2209,16-06-2024,South,Printer,ELECTRONICS,,,,Bob,Alice W.
+ORD2210,10-04-2024,South,Notebook,furniture,2,1200,,,John Doe
+ORD2211,21-04-2024,South,Notebook,Furniture,20,1500,,Alice,jane smith
+ORD2212,23-04-2024,EAST,Monitor ,office supplies,ten,250,,Eve,john doe
+ORD2213,26-02-2024,south ,Desk,Electronics,1,,,Eve,Eve T.
+ORD2214,14-04-2024,EAST,Pen,Furniture,1,,,Charlie,Alice W.
+ORD2215,07-02-2024,NORTH,Pen,office supplies,10,1200,,Bob,Eve T.
+ORD2216,25-04-2024,South,Desk,Office Supplies,1,,,Bob,michael B.
+ORD2217,24-05-2024,NORTH,Printer,ELECTRONICS,,one hundred,,bob,jane smith
+ORD2218,21-01-2024,east ,Pen,Electronics,,500,,Charlie,John Doe
+ORD2219,20-02-2024,North,Pen,furniture,,,,bob,Michael B.
+ORD2220,04-03-2024,North,Monitor ,furniture,10,100,,bob,John Doe
+ORD2221,31-01-2024,east ,Desk ,Electronics,2,,,bob,Eve T.
+ORD2222,21-04-2024,south ,Desk,Furniture,1,500,,,michael B.
+ORD2223,15-03-2024,South,Monitor ,Office Supplies,10,1500,,Eve,Alice W.
+ORD2224,10-04-2024,south ,Desk ,furniture,ten,1200,,,Alice W.
+ORD2225,24-01-2024,east ,Desk ,furniture,10,,,bob,john doe
+ORD2226,01-01-2024,east ,Printer,Furniture,5,one hundred,,Bob,john doe
+ORD2227,20-06-2024,east ,Notebook,ELECTRONICS,1,100,,Eve,john doe
+ORD2228,16-03-2024,West,Pen,office supplies,,1200,,Eve,Michael B.
+ORD2229,11-03-2024,South,Printer,office supplies,5,100,,David,jane smith
+ORD2230,03-06-2024,West,Notebook,Office Supplies,10,,,David,john doe
+ORD2231,15-06-2024,South,Desk,office supplies,,,,Alice,Eve T.
+ORD2232,08-06-2024,EAST,Notebook,ELECTRONICS,1,1200,,Bob,Eve T.
+ORD2233,14-02-2024,east ,Chair,Furniture,,one hundred,,,jane smith
+ORD2234,03-06-2024,south ,Notebook,office supplies,20,100,,Eve,Michael B.
+ORD2235,08-05-2024,east ,Monitor ,Furniture,10,250,,,Michael B.
+ORD2236,13-02-2024,east ,Chair,office supplies,,250,,bob,Eve T.
+ORD2237,10-05-2024,NORTH,Monitor ,Electronics,ten,one hundred,,Bob,Eve T.
+ORD2238,28-03-2024,West,Desk,office supplies,2,500,,Eve,Alice W.
+ORD2239,09-02-2024,West,Monitor ,Electronics,1,,,Charlie,jane smith
+ORD2240,14-01-2024,EAST,Notebook,Furniture,5,,,Alice,michael B.
+ORD2241,14-06-2024,EAST,Desk,ELECTRONICS,10,,,David,Michael B.
+ORD2242,02-03-2024,EAST,Monitor,Furniture,5,1500,,Alice,John Doe
+ORD2243,27-06-2024,South,Desk ,Electronics,ten,one hundred,,,John Doe
+ORD2244,24-04-2024,EAST,Laptop,ELECTRONICS,1,,,Charlie,jane smith
+ORD2245,26-01-2024,North,Printer,Furniture,1,1200,,Charlie,Eve T.
+ORD2246,15-01-2024,east ,Pen,Office Supplies,20,1200,,bob,michael B.
+ORD2247,13-06-2024,North,Laptop,Furniture,,500,,David,john doe
+ORD2248,15-03-2024,EAST,Laptop,office supplies,,250,,Alice,jane smith
+ORD2249,13-03-2024,West,Laptop,furniture,1,100,,Eve,john doe
+ORD2250,06-05-2024,east ,Monitor,office supplies,,1200,,David,jane smith
+ORD2251,01-03-2024,EAST,Chair,office supplies,,100,,Alice,Eve T.
+ORD2252,16-01-2024,east ,Printer,Furniture,10,one hundred,,Charlie,John Doe
+ORD2253,20-05-2024,EAST,Monitor,office supplies,5,100,,bob,michael B.
+ORD2254,07-02-2024,South,Pen,Electronics,5,1500,,Alice,Michael B.
+ORD2255,31-01-2024,east ,Desk,Electronics,20,250,,bob,Michael B.
+ORD2256,05-01-2024,North,Monitor,office supplies,1,1200,,Bob,Michael B.
+ORD2257,26-03-2024,south ,Desk,office supplies,20,100,,Bob,john doe
+ORD2258,06-04-2024,North,Monitor,furniture,5,100,,,John Doe
+ORD2259,07-05-2024,West,Printer,office supplies,,one hundred,,Charlie,john doe
+ORD2260,01-06-2024,South,Pen,Office Supplies,2,,,,jane smith
+ORD2261,23-06-2024,South,Pen,Electronics,5,one hundred,,David,Michael B.
+ORD2262,,NORTH,,Furniture,5,,,Alice,jane smith
+ORD2263,07-02-2024,EAST,Desk ,Furniture,10,1500,,Charlie,jane smith
+ORD2264,01-05-2024,NORTH,Chair,Electronics,10,one hundred,,Charlie,john doe
+ORD2265,08-06-2024,south ,Chair,furniture,10,500,,bob,Eve T.
+ORD2266,22-01-2024,east ,Desk ,Furniture,1,one hundred,,bob,Eve T.
+ORD2267,24-02-2024,South,Monitor,Electronics,,,,Eve,john doe
+ORD2268,04-04-2024,NORTH,Monitor,Furniture,ten,1500,,,john doe
+ORD2269,28-06-2024,NORTH,Desk ,ELECTRONICS,5,100,,bob,Eve T.
+ORD2270,25-01-2024,east ,Laptop,office supplies,10,one hundred,,Alice,John Doe
+ORD2271,24-02-2024,NORTH,Laptop,Office Supplies,ten,1200,,Alice,John Doe
+ORD2272,13-03-2024,EAST,Chair,Office Supplies,5,100,,bob,jane smith
+ORD2273,08-03-2024,east ,Pen,Furniture,10,,,,John Doe
+ORD2274,22-04-2024,south ,Monitor ,Office Supplies,,500,,Bob,John Doe
+ORD2275,03-06-2024,EAST,Notebook,Electronics,,one hundred,,,michael B.
+ORD2276,04-04-2024,south ,Monitor ,office supplies,,100,,Alice,Alice W.
+ORD2277,22-04-2024,North,Monitor,Furniture,5,500,,Charlie,jane smith
+ORD2278,31-01-2024,NORTH,Desk,Electronics,2,,,Bob,john doe
+ORD2279,16-01-2024,South,Monitor ,furniture,,,,Charlie,John Doe
+ORD2280,03-04-2024,North,Notebook,ELECTRONICS,,250,,Alice,Eve T.
+ORD2281,19-01-2024,EAST,Pen,furniture,,1500,,bob,john doe
+ORD2282,28-04-2024,EAST,Chair,Electronics,1,250,,David,Eve T.
+ORD2283,01-05-2024,EAST,Notebook,Office Supplies,10,,,Eve,Alice W.
+ORD2284,31-03-2024,NORTH,Chair,furniture,2,250,,Eve,Eve T.
+ORD2285,15-01-2024,east ,Desk ,furniture,20,500,,Bob,Eve T.
+ORD2286,03-03-2024,North,Chair,office supplies,10,500,,bob,jane smith
+ORD2287,08-03-2024,North,Chair,furniture,1,1500,,David,jane smith
+ORD2288,30-04-2024,EAST,Pen,furniture,5,one hundred,,bob,John Doe
+ORD2289,08-02-2024,south ,Printer,furniture,,250,,Bob,michael B.
+ORD2290,22-02-2024,North,Monitor ,furniture,1,1200,,,Alice W.
+ORD2291,22-04-2024,North,Laptop,ELECTRONICS,5,1500,,Bob,michael B.
+ORD2292,09-01-2024,South,Desk ,Furniture,1,100,,Charlie,michael B.
+ORD2293,24-05-2024,south ,Monitor ,ELECTRONICS,5,1200,,Charlie,michael B.
+ORD2294,17-03-2024,south ,Chair,Office Supplies,,one hundred,,,michael B.
+ORD2295,23-03-2024,South,Monitor ,Electronics,,500,,Charlie,jane smith
+ORD2296,02-06-2024,NORTH,Desk ,office supplies,20,250,,Alice,jane smith
+ORD2297,18-05-2024,South,Monitor,ELECTRONICS,ten,one hundred,,bob,michael B.
+ORD2298,09-01-2024,North,Monitor,office supplies,10,500,,bob,Michael B.
+ORD2299,21-03-2024,NORTH,Notebook,furniture,,,,Bob,Alice W.
+ORD2300,28-01-2024,North,Monitor ,office supplies,10,1200,,Bob,Eve T.
+ORD2301,08-06-2024,south ,Notebook,furniture,ten,,,Alice,michael B.
+ORD2302,05-04-2024,South,Pen,ELECTRONICS,ten,,,David,john doe
+ORD2303,03-03-2024,east ,Notebook,Office Supplies,ten,1500,,,Alice W.
+ORD2304,10-03-2024,EAST,Monitor,Office Supplies,2,250,,Bob,john doe
+ORD2305,16-02-2024,south ,Pen,furniture,5,1500,,David,Eve T.
+ORD2306,10-03-2024,West,Desk,Office Supplies,,250,,,John Doe
+ORD2307,05-02-2024,North,Monitor ,Office Supplies,ten,100,,bob,john doe
+ORD2308,03-01-2024,EAST,Monitor ,Furniture,10,1500,,Alice,Michael B.
+ORD2309,24-06-2024,south ,Chair,furniture,,one hundred,,Bob,michael B.
+ORD2310,13-04-2024,south ,Desk ,Furniture,1,1200,,,john doe
+ORD2311,23-05-2024,east ,Desk,ELECTRONICS,1,,,Alice,Alice W.
+ORD2312,06-02-2024,south ,Monitor,ELECTRONICS,ten,one hundred,,David,Eve T.
+ORD2313,10-01-2024,east ,Laptop,Electronics,2,100,,Charlie,Eve T.
+ORD2314,07-04-2024,east ,Printer,furniture,,1200,,Charlie,John Doe
+ORD2315,17-01-2024,EAST,Monitor ,ELECTRONICS,1,one hundred,,,Alice W.
+ORD2316,18-04-2024,South,Notebook,Office Supplies,1,one hundred,,Charlie,John Doe
+ORD2317,08-03-2024,South,Laptop,Office Supplies,20,250,,Bob,Eve T.
+ORD2318,02-06-2024,North,Laptop,office supplies,ten,1200,,bob,john doe
+ORD2319,20-04-2024,EAST,Notebook,ELECTRONICS,20,1500,,bob,john doe
+ORD2320,04-01-2024,south ,Chair,Office Supplies,5,,,Eve,michael B.
+ORD2321,19-03-2024,West,Printer,furniture,5,,,,Eve T.
+ORD2322,10-04-2024,NORTH,Desk ,Office Supplies,1,1500,,Alice,John Doe
+ORD2323,05-02-2024,east ,Laptop,furniture,,,,Eve,john doe
+ORD2324,,North,,furniture,2,,,,jane smith
+ORD2325,08-06-2024,West,Printer,Office Supplies,ten,1200,,Charlie,Alice W.
+ORD2326,,EAST,,Furniture,5,100,,David,Eve T.
+ORD2327,12-05-2024,West,Monitor,Furniture,ten,100,,Eve,michael B.
+ORD2328,14-02-2024,EAST,Pen,Electronics,1,,,Eve,john doe
+ORD2329,08-06-2024,south ,Laptop,Office Supplies,,1500,,Bob,michael B.
+ORD2330,15-01-2024,NORTH,Printer,furniture,5,one hundred,,Bob,John Doe
+ORD2331,22-03-2024,NORTH,Monitor,office supplies,1,,,Eve,Michael B.
+ORD2332,03-02-2024,EAST,Notebook,office supplies,,,,Charlie,michael B.
+ORD2333,14-02-2024,North,Monitor,Furniture,20,1200,,,john doe
+ORD2334,29-01-2024,east ,Printer,Furniture,,one hundred,,bob,Eve T.
+ORD2335,23-01-2024,North,Monitor ,Office Supplies,,500,,,Eve T.
+ORD2336,26-03-2024,North,Monitor ,furniture,ten,250,,Alice,Alice W.
+ORD2337,17-06-2024,West,Chair,ELECTRONICS,,one hundred,,David,jane smith
+ORD2338,22-05-2024,North,Desk ,furniture,2,one hundred,,Alice,John Doe
+ORD2339,24-03-2024,south ,Monitor ,Office Supplies,5,one hundred,,Eve,jane smith
+ORD2340,21-01-2024,North,Desk ,furniture,1,one hundred,,Eve,michael B.
+ORD2341,11-01-2024,West,Desk ,Furniture,,100,,Alice,michael B.
+ORD2342,16-02-2024,North,Desk ,ELECTRONICS,20,250,,Charlie,Eve T.
+ORD2343,03-04-2024,east ,Pen,Electronics,2,1200,,David,john doe
+ORD2344,08-02-2024,North,Laptop,Electronics,,500,,Charlie,John Doe
+ORD2345,22-01-2024,West,Notebook,Furniture,10,1200,,Eve,john doe
+ORD2346,07-04-2024,North,Monitor,Office Supplies,1,1200,,Alice,jane smith
+ORD2347,05-05-2024,West,Desk ,Electronics,10,100,,,Michael B.
+ORD2348,23-03-2024,South,Monitor,furniture,ten,,,David,michael B.
+ORD2349,08-06-2024,South,Monitor ,ELECTRONICS,,one hundred,,Bob,Eve T.
+ORD2350,01-03-2024,West,Desk ,Electronics,,100,,Bob,john doe
+ORD2351,01-06-2024,North,Pen,ELECTRONICS,10,100,,Eve,Alice W.
+ORD2352,25-02-2024,south ,Desk,Furniture,20,one hundred,,,Michael B.
+ORD2353,15-03-2024,NORTH,Desk,office supplies,1,100,,,Eve T.
+ORD2354,04-02-2024,South,Pen,Office Supplies,2,250,,Charlie,Eve T.
+ORD2355,11-03-2024,EAST,Laptop,Furniture,20,1500,,Charlie,jane smith
+ORD2356,04-01-2024,South,Monitor,Furniture,ten,100,,,michael B.
+ORD2357,09-06-2024,NORTH,Desk ,ELECTRONICS,ten,500,,bob,jane smith
+ORD2358,05-02-2024,NORTH,Printer,furniture,10,one hundred,,David,John Doe
+ORD2359,09-04-2024,South,Monitor ,ELECTRONICS,1,,,David,jane smith
+ORD2360,22-05-2024,east ,Notebook,furniture,5,1500,,David,jane smith
+ORD2361,04-04-2024,North,Pen,Office Supplies,2,100,,David,jane smith
+ORD2362,09-01-2024,NORTH,Monitor,Furniture,ten,1500,,bob,john doe
+ORD2363,21-04-2024,east ,Printer,Furniture,20,1200,,,john doe
+ORD2364,24-06-2024,North,Laptop,office supplies,,1500,,Bob,Michael B.
+ORD2365,20-05-2024,South,Desk ,Electronics,ten,1200,,,Eve T.
+ORD2366,27-03-2024,NORTH,Chair,Electronics,20,,,Bob,Eve T.
+ORD2367,04-02-2024,EAST,Monitor,ELECTRONICS,,500,,bob,Alice W.
+ORD2368,23-06-2024,east ,Notebook,furniture,,one hundred,,Eve,john doe
+ORD2369,30-06-2024,North,Chair,office supplies,,250,,Eve,michael B.
+ORD2370,28-03-2024,east ,Pen,Office Supplies,,1200,,Bob,Alice W.
+ORD2371,01-03-2024,South,Pen,furniture,ten,100,,Alice,jane smith
+ORD2372,29-01-2024,South,Desk,Furniture,ten,100,,Bob,Eve T.
+ORD2373,16-04-2024,south ,Printer,Office Supplies,1,,,David,Alice W.
+ORD2374,24-01-2024,West,Desk ,Furniture,,100,,Charlie,Michael B.
+ORD2375,10-05-2024,North,Notebook,office supplies,2,,,Charlie,Alice W.
+ORD2376,06-05-2024,NORTH,Chair,office supplies,2,one hundred,,,Michael B.
+ORD2377,09-03-2024,south ,Monitor,furniture,20,,,Charlie,John Doe
+ORD2378,14-06-2024,NORTH,Monitor,Furniture,2,250,,Charlie,John Doe
+ORD2379,19-03-2024,south ,Chair,ELECTRONICS,5,100,,Alice,Michael B.
+ORD2380,24-01-2024,south ,Monitor,ELECTRONICS,10,one hundred,,Alice,jane smith
+ORD2381,24-03-2024,east ,Printer,office supplies,20,500,,,michael B.
+ORD2382,09-04-2024,NORTH,Monitor,ELECTRONICS,ten,100,,,john doe
+ORD2383,17-04-2024,EAST,Desk,ELECTRONICS,ten,,,Eve,michael B.
+ORD2384,18-01-2024,West,Desk ,Furniture,20,,,Bob,Alice W.
+ORD2385,23-06-2024,North,Pen,office supplies,20,500,,Charlie,jane smith
+ORD2386,21-05-2024,North,Monitor ,Office Supplies,,,,Charlie,michael B.
+ORD2387,11-02-2024,South,Pen,Office Supplies,5,1500,,David,John Doe
+ORD2388,19-04-2024,south ,Notebook,furniture,,1200,,Eve,michael B.
+ORD2389,24-03-2024,south ,Desk,Furniture,,one hundred,,David,Eve T.
+ORD2390,21-02-2024,West,Pen,Office Supplies,1,1500,,,John Doe
+ORD2391,01-01-2024,NORTH,Notebook,ELECTRONICS,10,100,,David,jane smith
+ORD2392,29-01-2024,south ,Printer,Office Supplies,,500,,Alice,Eve T.
+ORD2393,10-01-2024,NORTH,Chair,furniture,ten,,,Alice,Michael B.
+ORD2394,15-05-2024,east ,Pen,furniture,ten,250,,,michael B.
+ORD2395,10-02-2024,West,Pen,furniture,2,,,Alice,Alice W.
+ORD2396,06-04-2024,east ,Desk,Office Supplies,5,,,,John Doe
+ORD2397,23-03-2024,south ,Printer,furniture,5,100,,Bob,john doe
+ORD2398,15-06-2024,North,Printer,Furniture,10,250,,,Michael B.
+ORD2399,06-05-2024,NORTH,Desk ,ELECTRONICS,10,,,Eve,John Doe
+ORD2400,28-02-2024,North,Chair,ELECTRONICS,,,,Charlie,John Doe
+ORD2401,09-01-2024,south ,Printer,Office Supplies,ten,100,,Charlie,John Doe
+ORD2402,27-03-2024,West,Notebook,Electronics,10,100,,Alice,Michael B.
+ORD2403,10-06-2024,NORTH,Chair,office supplies,20,1500,,David,Eve T.
+ORD2404,10-06-2024,NORTH,Notebook,office supplies,,100,,Charlie,jane smith
+ORD2405,10-02-2024,South,Printer,office supplies,2,1200,,bob,Alice W.
+ORD2406,30-05-2024,EAST,Monitor ,ELECTRONICS,ten,1500,,,Michael B.
+ORD2407,21-06-2024,EAST,Notebook,ELECTRONICS,5,1500,,Eve,michael B.
+ORD2408,19-01-2024,West,Laptop,office supplies,2,1200,,David,Eve T.
+ORD2409,04-04-2024,North,Chair,Electronics,5,250,,Eve,jane smith
+ORD2410,31-03-2024,south ,Printer,Furniture,10,250,,Alice,Alice W.
+ORD2411,26-04-2024,West,Laptop,office supplies,,1500,,bob,Michael B.
+ORD2412,28-02-2024,North,Desk,furniture,ten,,,Bob,michael B.
+ORD2413,04-04-2024,south ,Chair,Office Supplies,20,1500,,bob,Alice W.
+ORD2414,08-05-2024,EAST,Monitor ,ELECTRONICS,1,one hundred,,,Michael B.
+ORD2415,17-05-2024,South,Desk,Furniture,,250,,Charlie,Alice W.
+ORD2416,15-02-2024,NORTH,Notebook,Electronics,10,1200,,Eve,Michael B.
+ORD2417,06-02-2024,east ,Desk ,Furniture,20,1200,,David,John Doe
+ORD2418,10-06-2024,NORTH,Printer,Furniture,5,,,bob,Michael B.
+ORD2419,04-06-2024,EAST,Notebook,Office Supplies,10,100,,bob,john doe
+ORD2420,27-02-2024,EAST,Desk ,Electronics,2,,,David,john doe
+ORD2421,30-03-2024,South,Printer,Electronics,ten,500,,,michael B.
+ORD2422,13-03-2024,West,Pen,Electronics,ten,500,,Eve,Alice W.
+ORD2423,06-05-2024,EAST,Pen,Furniture,2,500,,bob,michael B.
+ORD2424,01-05-2024,NORTH,Desk ,furniture,,1200,,Bob,jane smith
+ORD2425,17-05-2024,east ,Desk ,Office Supplies,2,1200,,David,Alice W.
+ORD2426,16-05-2024,North,Desk ,ELECTRONICS,2,1200,,Eve,Michael B.
+ORD2427,05-06-2024,South,Desk ,ELECTRONICS,2,1500,,Charlie,michael B.
+ORD2428,15-04-2024,North,Pen,Furniture,ten,,,,Eve T.
+ORD2429,23-04-2024,NORTH,Notebook,Electronics,20,250,,Charlie,Eve T.
+ORD2430,02-02-2024,east ,Printer,Office Supplies,5,500,,Eve,michael B.
+ORD2431,18-05-2024,EAST,Monitor ,Office Supplies,20,,,,jane smith
+ORD2432,13-01-2024,EAST,Notebook,Office Supplies,,one hundred,,Charlie,Eve T.
+ORD2433,28-02-2024,West,Monitor ,Electronics,5,1500,,Charlie,Eve T.
+ORD2434,16-05-2024,North,Desk,furniture,,1200,,Bob,john doe
+ORD2435,26-02-2024,West,Monitor ,ELECTRONICS,,250,,,john doe
+ORD2436,11-02-2024,West,Desk,Electronics,5,,,bob,John Doe
+ORD2437,15-04-2024,NORTH,Monitor,Furniture,1,100,,Eve,michael B.
+ORD2438,18-06-2024,NORTH,Desk ,Office Supplies,,100,,David,michael B.
+ORD2439,01-04-2024,NORTH,Desk,office supplies,,100,,,jane smith
+ORD2440,22-06-2024,South,Laptop,ELECTRONICS,ten,500,,Eve,jane smith
+ORD2441,15-04-2024,south ,Monitor ,ELECTRONICS,2,1200,,,jane smith
+ORD2442,04-06-2024,North,Monitor,Furniture,10,,,Charlie,michael B.
+ORD2443,11-03-2024,South,Chair,ELECTRONICS,2,1500,,Eve,Eve T.
+ORD2444,09-05-2024,EAST,Desk ,office supplies,1,500,,David,Michael B.
+ORD2445,20-02-2024,east ,Chair,Furniture,,,,,Eve T.
+ORD2446,,south ,,furniture,,100,,Bob,Michael B.
+ORD2447,03-06-2024,EAST,Printer,ELECTRONICS,10,250,,David,Eve T.
+ORD2448,09-04-2024,South,Monitor,Electronics,20,1500,,bob,michael B.
+ORD2449,09-03-2024,South,Chair,Office Supplies,,100,,Charlie,Alice W.
+ORD2450,08-03-2024,North,Chair,ELECTRONICS,5,one hundred,,Alice,Eve T.
+ORD2451,04-01-2024,North,Notebook,ELECTRONICS,5,500,,Charlie,michael B.
+ORD2452,18-02-2024,West,Printer,office supplies,2,500,,Alice,Michael B.
+ORD2453,05-01-2024,south ,Desk ,furniture,1,,,Eve,Alice W.
+ORD2454,11-06-2024,south ,Notebook,Electronics,1,one hundred,,,Eve T.
+ORD2455,21-04-2024,east ,Monitor,Electronics,5,500,,David,John Doe
+ORD2456,04-03-2024,South,Laptop,ELECTRONICS,1,1500,,Charlie,Michael B.
+ORD2457,17-05-2024,North,Monitor ,Furniture,,,,bob,john doe
+ORD2458,14-06-2024,North,Laptop,Furniture,ten,1200,,Charlie,Eve T.
+ORD2459,09-05-2024,east ,Monitor,Office Supplies,,one hundred,,,jane smith
+ORD2460,18-04-2024,NORTH,Monitor,Furniture,2,1500,,Bob,Eve T.
+ORD2461,23-06-2024,south ,Chair,Office Supplies,,1200,,Charlie,jane smith
+ORD2462,05-04-2024,West,Monitor,office supplies,,1200,,bob,Michael B.
+ORD2463,12-06-2024,east ,Desk,Office Supplies,1,,,David,jane smith
+ORD2464,06-01-2024,south ,Monitor ,Furniture,1,1200,,Bob,Michael B.
+ORD2465,28-03-2024,east ,Desk,Electronics,10,one hundred,,Charlie,john doe
+ORD2466,17-03-2024,EAST,Monitor ,Office Supplies,,,,bob,Eve T.
+ORD2467,15-01-2024,South,Desk,Office Supplies,20,250,,David,john doe
+ORD2468,30-03-2024,South,Notebook,ELECTRONICS,1,100,,David,Michael B.
+ORD2469,01-05-2024,south ,Chair,Electronics,20,500,,Alice,john doe
+ORD2470,24-05-2024,EAST,Chair,office supplies,,,,bob,Michael B.
+ORD2471,02-06-2024,South,Desk ,Office Supplies,20,500,,Bob,michael B.
+ORD2472,24-05-2024,east ,Monitor,Furniture,10,1500,,Alice,michael B.
+ORD2473,13-06-2024,NORTH,Chair,office supplies,20,one hundred,,Eve,Michael B.
+ORD2474,15-01-2024,South,Desk,Office Supplies,,250,,Alice,jane smith
+ORD2475,19-06-2024,North,Laptop,office supplies,ten,1200,,bob,Alice W.
+ORD2476,11-05-2024,West,Chair,ELECTRONICS,2,1500,,David,john doe
+ORD2477,20-02-2024,West,Chair,Furniture,2,1500,,,jane smith
+ORD2478,28-04-2024,South,Chair,ELECTRONICS,20,500,,Charlie,john doe
+ORD2479,03-04-2024,EAST,Pen,Electronics,,,,Bob,John Doe
+ORD2480,03-01-2024,NORTH,Desk,furniture,5,,,bob,Eve T.
+ORD2481,16-06-2024,NORTH,Notebook,Electronics,10,250,,bob,john doe
+ORD2482,08-06-2024,east ,Printer,Electronics,10,,,David,John Doe
+ORD2483,02-06-2024,NORTH,Pen,ELECTRONICS,1,,,Bob,Michael B.
+ORD2484,17-04-2024,east ,Desk,furniture,20,1500,,Bob,michael B.
+ORD2485,21-04-2024,South,Monitor,Office Supplies,,,,bob,jane smith
+ORD2486,15-05-2024,North,Notebook,Furniture,,1200,,Alice,Alice W.
+ORD2487,09-04-2024,West,Monitor ,office supplies,5,1500,,Eve,Eve T.
+ORD2488,24-03-2024,EAST,Monitor ,Office Supplies,5,,,Eve,John Doe
+ORD2489,08-01-2024,South,Pen,ELECTRONICS,ten,,,bob,Alice W.
+ORD2490,22-02-2024,North,Monitor,Office Supplies,,500,,Alice,jane smith
+ORD2491,10-06-2024,EAST,Pen,furniture,1,,,Eve,Eve T.
+ORD2492,07-02-2024,South,Desk,ELECTRONICS,10,one hundred,,Eve,john doe
+ORD2493,28-06-2024,NORTH,Monitor,office supplies,20,100,,Eve,john doe
+ORD2494,17-02-2024,South,Pen,office supplies,20,500,,Charlie,Michael B.
+ORD2495,05-03-2024,North,Monitor ,furniture,ten,one hundred,,Bob,Alice W.
+ORD2496,12-03-2024,south ,Desk ,furniture,5,250,,Charlie,Eve T.
+ORD2497,15-02-2024,south ,Desk ,Furniture,5,,,Charlie,Michael B.
+ORD2498,12-04-2024,NORTH,Monitor ,Electronics,ten,100,,David,Michael B.
+ORD2499,06-02-2024,West,Desk ,Furniture,1,,,,michael B.
+ORD2500,15-04-2024,NORTH,Chair,Electronics,2,one hundred,,bob,michael B.
+ORD2501,11-06-2024,North,Chair,furniture,1,100,,Bob,john doe
+ORD2502,22-04-2024,South,Pen,Office Supplies,ten,250,,bob,john doe
+ORD2503,14-01-2024,West,Desk,office supplies,5,,,Bob,john doe
+ORD2504,19-05-2024,West,Pen,Electronics,2,one hundred,,Charlie,Michael B.
+ORD2505,28-04-2024,south ,Printer,furniture,ten,1500,,David,michael B.
+ORD2506,14-01-2024,NORTH,Printer,Office Supplies,,,,David,John Doe
+ORD2507,27-03-2024,east ,Notebook,Furniture,5,1500,,Alice,michael B.
+ORD2508,08-01-2024,NORTH,Notebook,Office Supplies,ten,,,Alice,john doe
+ORD2509,06-02-2024,EAST,Monitor,office supplies,1,100,,Charlie,John Doe
+ORD2510,,South,,Office Supplies,2,,,Eve,john doe
+ORD2511,07-06-2024,North,Printer,Electronics,5,,,Eve,jane smith
+ORD2512,25-05-2024,east ,Pen,Office Supplies,2,,,Alice,michael B.
+ORD2513,11-03-2024,south ,Desk ,furniture,ten,,,Charlie,Eve T.
+ORD2514,16-01-2024,EAST,Chair,furniture,2,,,Charlie,jane smith
+ORD2515,19-01-2024,EAST,Laptop,furniture,5,1200,,Alice,Alice W.
+ORD2516,,south ,,ELECTRONICS,ten,100,,Alice,Michael B.
+ORD2517,,West,,Furniture,,,,Bob,jane smith
+ORD2518,14-02-2024,east ,Desk ,Electronics,20,,,Alice,jane smith
+ORD2519,28-05-2024,EAST,Notebook,office supplies,5,,,,jane smith
+ORD2520,05-02-2024,EAST,Monitor,office supplies,ten,250,,Bob,Alice W.
+ORD2521,07-06-2024,south ,Notebook,Office Supplies,,100,,bob,michael B.
+ORD2522,12-02-2024,EAST,Printer,Electronics,1,,,Bob,jane smith
+ORD2523,11-03-2024,east ,Monitor,Electronics,2,1200,,David,John Doe
+ORD2524,23-01-2024,east ,Desk,office supplies,10,1200,,Bob,Alice W.
+ORD2525,,east ,,furniture,1,100,,David,Alice W.
+ORD2526,19-03-2024,NORTH,Monitor,Furniture,,250,,Alice,Alice W.
+ORD2527,27-01-2024,EAST,Laptop,furniture,2,500,,Eve,michael B.
+ORD2528,26-03-2024,North,Laptop,furniture,10,,,bob,john doe
+ORD2529,01-01-2024,east ,Printer,Office Supplies,ten,,,David,john doe
+ORD2530,,south ,,Electronics,5,250,,Alice,john doe
+ORD2531,06-05-2024,south ,Monitor ,office supplies,,1500,,Charlie,Michael B.
+ORD2532,29-05-2024,NORTH,Desk ,Office Supplies,2,100,,David,John Doe
+ORD2533,06-01-2024,south ,Desk ,office supplies,,1200,,Eve,John Doe
+ORD2534,16-04-2024,east ,Monitor ,ELECTRONICS,10,1500,,Charlie,Alice W.
+ORD2535,01-06-2024,south ,Notebook,office supplies,10,1200,,Bob,Michael B.
+ORD2536,08-04-2024,South,Laptop,Office Supplies,,100,,,jane smith
+ORD2537,23-06-2024,North,Pen,Office Supplies,1,,,Bob,Eve T.
+ORD2538,25-01-2024,east ,Printer,Furniture,5,,,bob,Eve T.
+ORD2539,16-03-2024,east ,Monitor ,Electronics,ten,,,Charlie,jane smith
+ORD2540,03-05-2024,east ,Desk ,Electronics,10,100,,bob,John Doe
+ORD2541,17-05-2024,West,Monitor ,office supplies,1,1200,,,Eve T.
+ORD2542,06-01-2024,EAST,Laptop,ELECTRONICS,,1500,,David,jane smith
+ORD2543,06-06-2024,NORTH,Desk ,Electronics,ten,1200,,,Michael B.
+ORD2544,08-01-2024,east ,Monitor,Furniture,,1200,,Eve,Eve T.
+ORD2545,20-03-2024,NORTH,Chair,Office Supplies,20,one hundred,,bob,Eve T.
+ORD2546,20-03-2024,east ,Desk ,Furniture,2,100,,Eve,Eve T.
+ORD2547,14-05-2024,West,Monitor,Office Supplies,,1500,,Alice,John Doe
+ORD2548,13-04-2024,South,Pen,office supplies,ten,1500,,Charlie,Alice W.
+ORD2549,08-04-2024,east ,Monitor ,Furniture,5,100,,bob,michael B.
+ORD2550,23-06-2024,NORTH,Laptop,Furniture,ten,,,Bob,Michael B.
+ORD2551,04-03-2024,EAST,Desk,Office Supplies,5,1200,,Bob,John Doe
+ORD2552,12-02-2024,West,Monitor ,Electronics,2,100,,,Alice W.
+ORD2553,12-03-2024,east ,Printer,ELECTRONICS,ten,one hundred,,David,Michael B.
+ORD2554,11-05-2024,South,Chair,Electronics,20,,,Bob,John Doe
+ORD2555,28-01-2024,east ,Pen,Office Supplies,2,500,,Eve,john doe
+ORD2556,14-06-2024,east ,Monitor,Office Supplies,10,1200,,,Michael B.
+ORD2557,,North,,furniture,,,,David,michael B.
+ORD2558,14-01-2024,North,Pen,Furniture,1,,,Bob,Eve T.
+ORD2559,09-03-2024,South,Desk ,Furniture,20,1200,,Charlie,Alice W.
+ORD2560,23-06-2024,West,Notebook,furniture,,1500,,Bob,Eve T.
+ORD2561,30-01-2024,North,Laptop,Electronics,5,1200,,Charlie,Alice W.
+ORD2562,30-03-2024,NORTH,Notebook,ELECTRONICS,10,1200,,Eve,John Doe
+ORD2563,27-02-2024,West,Desk ,Electronics,2,,,bob,Michael B.
+ORD2564,22-05-2024,east ,Desk ,Electronics,2,250,,David,john doe
+ORD2565,27-02-2024,east ,Desk ,office supplies,10,,,Eve,michael B.
+ORD2566,29-05-2024,North,Pen,office supplies,10,250,,Bob,michael B.
+ORD2567,27-03-2024,North,Desk,Electronics,10,one hundred,,Bob,john doe
+ORD2568,,West,,ELECTRONICS,,,,Alice,jane smith
+ORD2569,02-06-2024,EAST,Pen,Furniture,1,1200,,Charlie,michael B.
+ORD2570,14-02-2024,South,Chair,furniture,ten,1500,,,jane smith
+ORD2571,23-03-2024,South,Desk ,Furniture,5,,,David,jane smith
+ORD2572,26-03-2024,West,Desk,Furniture,ten,100,,Bob,Eve T.
+ORD2573,21-01-2024,South,Printer,ELECTRONICS,ten,1200,,Charlie,Alice W.
+ORD2574,28-04-2024,south ,Desk ,Electronics,,,,bob,jane smith
+ORD2575,,NORTH,,Furniture,20,250,,Eve,Eve T.
+ORD2576,02-03-2024,North,Notebook,ELECTRONICS,20,one hundred,,Charlie,Michael B.
+ORD2577,02-02-2024,South,Monitor ,ELECTRONICS,5,,,Charlie,John Doe
+ORD2578,23-01-2024,NORTH,Laptop,office supplies,10,250,,Alice,Michael B.
+ORD2579,09-05-2024,South,Monitor,Office Supplies,,250,,Eve,John Doe
+ORD2580,03-04-2024,south ,Printer,ELECTRONICS,1,1500,,Bob,Alice W.
+ORD2581,27-04-2024,North,Chair,Office Supplies,2,one hundred,,bob,jane smith
+ORD2582,29-03-2024,EAST,Monitor,furniture,,1500,,Eve,john doe
+ORD2583,21-06-2024,North,Pen,ELECTRONICS,5,,,bob,michael B.
+ORD2584,13-02-2024,North,Laptop,office supplies,1,100,,bob,michael B.
+ORD2585,27-05-2024,North,Monitor,ELECTRONICS,,500,,David,michael B.
+ORD2586,02-05-2024,West,Desk ,Furniture,ten,100,,David,michael B.
+ORD2587,03-02-2024,NORTH,Monitor ,ELECTRONICS,,500,,David,jane smith
+ORD2588,01-01-2024,West,Monitor ,ELECTRONICS,ten,1500,,David,Alice W.
+ORD2589,26-02-2024,South,Desk ,Electronics,20,100,,,Michael B.
+ORD2590,29-01-2024,EAST,Desk,Furniture,5,one hundred,,bob,John Doe
+ORD2591,17-06-2024,North,Laptop,ELECTRONICS,,500,,David,Alice W.
+ORD2592,22-01-2024,South,Laptop,Furniture,2,,,Bob,Alice W.
+ORD2593,23-05-2024,NORTH,Monitor ,Electronics,1,250,,David,jane smith
+ORD2594,15-03-2024,east ,Chair,ELECTRONICS,2,500,,David,Alice W.
+ORD2595,27-05-2024,West,Monitor,Furniture,,one hundred,,Bob,jane smith
+ORD2596,08-01-2024,West,Monitor,office supplies,1,100,,David,John Doe
+ORD2597,18-04-2024,EAST,Desk,Office Supplies,20,,,Eve,michael B.
+ORD2598,23-01-2024,South,Notebook,furniture,1,,,Bob,jane smith
+ORD2599,10-04-2024,NORTH,Notebook,Electronics,,1500,,Charlie,Eve T.
+ORD2600,20-05-2024,south ,Notebook,office supplies,,1500,,Charlie,Michael B.
+ORD2601,18-03-2024,NORTH,Chair,Electronics,ten,,,,Eve T.
+ORD2602,25-01-2024,NORTH,Notebook,furniture,2,250,,Alice,Alice W.
+ORD2603,25-04-2024,South,Pen,furniture,10,250,,Alice,Alice W.
+ORD2604,01-04-2024,EAST,Pen,office supplies,20,1500,,Bob,michael B.
+ORD2605,11-03-2024,south ,Chair,Electronics,ten,250,,,john doe
+ORD2606,22-04-2024,South,Monitor,office supplies,5,500,,bob,Eve T.
+ORD2607,19-03-2024,West,Monitor ,office supplies,1,one hundred,,,john doe
+ORD2608,21-02-2024,NORTH,Monitor,Electronics,ten,,,David,john doe
+ORD2609,25-06-2024,West,Chair,Office Supplies,1,,,,John Doe
+ORD2610,14-02-2024,North,Laptop,office supplies,ten,500,,bob,Eve T.
+ORD2611,10-06-2024,West,Desk,office supplies,,,,Bob,michael B.
+ORD2612,09-06-2024,east ,Desk,ELECTRONICS,,250,,Bob,Alice W.
+ORD2613,05-06-2024,NORTH,Monitor ,Electronics,,one hundred,,David,john doe
+ORD2614,10-03-2024,NORTH,Printer,Furniture,1,100,,Bob,Eve T.
+ORD2615,14-05-2024,NORTH,Pen,Office Supplies,5,250,,Alice,Eve T.
+ORD2616,10-02-2024,NORTH,Monitor ,ELECTRONICS,5,100,,Charlie,Michael B.
+ORD2617,30-06-2024,EAST,Printer,Furniture,ten,,,Charlie,Eve T.
+ORD2618,06-01-2024,West,Pen,Office Supplies,,,,Alice,Michael B.
+ORD2619,02-04-2024,North,Monitor,ELECTRONICS,10,,,Charlie,Alice W.
+ORD2620,17-03-2024,EAST,Monitor,furniture,,1500,,bob,michael B.
+ORD2621,17-01-2024,south ,Laptop,office supplies,1,250,,Eve,Alice W.
+ORD2622,08-01-2024,South,Chair,Electronics,2,,,Eve,john doe
+ORD2623,03-02-2024,North,Notebook,Furniture,20,1200,,Charlie,John Doe
+ORD2624,09-06-2024,North,Chair,office supplies,2,,,Alice,john doe
+ORD2625,23-05-2024,North,Chair,furniture,,1200,,Bob,jane smith
+ORD2626,29-04-2024,North,Desk,Furniture,5,1500,,Charlie,Michael B.
+ORD2627,,South,,Furniture,,1500,,Bob,Alice W.
+ORD2628,24-04-2024,south ,Desk ,office supplies,20,,,Charlie,Alice W.
+ORD2629,11-06-2024,south ,Monitor,office supplies,20,,,Alice,john doe
+ORD2630,26-05-2024,South,Printer,Furniture,10,,,Eve,Michael B.
+ORD2631,22-01-2024,EAST,Monitor ,furniture,,250,,David,Eve T.
+ORD2632,17-06-2024,West,Printer,office supplies,,,,David,michael B.
+ORD2633,11-05-2024,North,Monitor ,ELECTRONICS,10,250,,Eve,michael B.
+ORD2634,21-04-2024,EAST,Monitor,office supplies,ten,,,Charlie,Michael B.
+ORD2635,14-06-2024,EAST,Laptop,office supplies,,100,,,John Doe
+ORD2636,,EAST,,Office Supplies,,250,,Charlie,John Doe
+ORD2637,02-05-2024,east ,Printer,Electronics,20,100,,David,Michael B.
+ORD2638,06-05-2024,south ,Pen,Electronics,5,1500,,Eve,John Doe
+ORD2639,09-05-2024,EAST,Desk,ELECTRONICS,ten,500,,Charlie,jane smith
+ORD2640,18-03-2024,EAST,Printer,Furniture,,1500,,Alice,michael B.
+ORD2641,21-01-2024,West,Desk ,office supplies,ten,one hundred,,Eve,jane smith
+ORD2642,04-02-2024,east ,Desk ,Furniture,,250,,Eve,john doe
+ORD2643,03-01-2024,West,Printer,furniture,,1500,,Charlie,John Doe
+ORD2644,26-01-2024,east ,Notebook,Office Supplies,10,,,Alice,john doe
+ORD2645,05-05-2024,NORTH,Desk ,Electronics,1,one hundred,,Alice,Alice W.
+ORD2646,07-02-2024,North,Chair,office supplies,,1200,,,michael B.
+ORD2647,10-01-2024,EAST,Monitor,office supplies,2,250,,Bob,jane smith
+ORD2648,15-05-2024,North,Pen,Furniture,5,,,David,michael B.
+ORD2649,05-04-2024,West,Desk,furniture,5,1200,,,jane smith
+ORD2650,25-02-2024,south ,Desk,ELECTRONICS,1,,,bob,jane smith
+ORD2651,14-02-2024,West,Monitor,ELECTRONICS,,,,bob,Michael B.
+ORD2652,20-05-2024,EAST,Printer,Office Supplies,,500,,Charlie,john doe
+ORD2653,09-06-2024,EAST,Chair,office supplies,ten,250,,David,Michael B.
+ORD2654,24-01-2024,South,Notebook,Electronics,ten,1500,,Alice,Eve T.
+ORD2655,21-03-2024,south ,Monitor ,Office Supplies,10,,,,Alice W.
+ORD2656,16-06-2024,South,Notebook,Office Supplies,5,1200,,Alice,John Doe
+ORD2657,21-01-2024,east ,Printer,Furniture,5,500,,,John Doe
+ORD2658,24-06-2024,east ,Notebook,Office Supplies,,1500,,bob,Michael B.
+ORD2659,05-05-2024,EAST,Monitor ,office supplies,1,250,,Bob,michael B.
+ORD2660,13-02-2024,NORTH,Desk,office supplies,10,500,,Bob,Michael B.
+ORD2661,04-04-2024,south ,Pen,ELECTRONICS,10,1500,,Alice,Alice W.
+ORD2662,21-01-2024,North,Desk ,Electronics,1,one hundred,,Charlie,Alice W.
+ORD2663,14-06-2024,east ,Laptop,office supplies,1,1200,,Bob,jane smith
+ORD2664,13-01-2024,NORTH,Pen,furniture,10,250,,David,Michael B.
+ORD2665,26-02-2024,EAST,Monitor,Electronics,20,1200,,Alice,jane smith
+ORD2666,26-04-2024,EAST,Monitor,office supplies,2,1500,,Bob,john doe
+ORD2667,16-01-2024,south ,Laptop,Office Supplies,10,,,David,michael B.
+ORD2668,11-05-2024,east ,Laptop,Electronics,1,100,,Bob,Alice W.
+ORD2669,02-04-2024,EAST,Chair,office supplies,,100,,Alice,jane smith
+ORD2670,02-02-2024,West,Monitor,Electronics,,500,,Alice,Eve T.
+ORD2671,19-02-2024,south ,Monitor,furniture,10,250,,Bob,michael B.
+ORD2672,10-01-2024,east ,Laptop,ELECTRONICS,,1500,,David,John Doe
+ORD2673,07-06-2024,NORTH,Monitor ,Electronics,ten,,,,michael B.
+ORD2674,02-01-2024,EAST,Monitor,Furniture,5,,,Charlie,John Doe
+ORD2675,26-06-2024,West,Monitor,Office Supplies,5,one hundred,,Bob,Alice W.
+ORD2676,02-01-2024,south ,Notebook,ELECTRONICS,20,250,,bob,John Doe
+ORD2677,13-02-2024,North,Laptop,Electronics,1,100,,Alice,jane smith
+ORD2678,06-04-2024,South,Laptop,Furniture,1,one hundred,,bob,michael B.
+ORD2679,27-03-2024,West,Desk ,Office Supplies,20,1200,,Alice,michael B.
+ORD2680,17-06-2024,South,Chair,office supplies,1,,,Charlie,Michael B.
+ORD2681,07-02-2024,South,Notebook,Office Supplies,20,1200,,Charlie,Michael B.
+ORD2682,22-06-2024,South,Monitor ,furniture,2,1200,,Alice,Eve T.
+ORD2683,04-06-2024,South,Desk ,Furniture,ten,,,Bob,michael B.
+ORD2684,16-04-2024,West,Pen,furniture,20,,,Eve,Alice W.
+ORD2685,18-05-2024,east ,Monitor,Electronics,20,1500,,Charlie,Alice W.
+ORD2686,05-02-2024,east ,Notebook,Furniture,2,,,Charlie,michael B.
+ORD2687,05-06-2024,West,Monitor,furniture,10,,,bob,Eve T.
+ORD2688,07-04-2024,North,Chair,furniture,,1500,,David,john doe
+ORD2689,04-02-2024,NORTH,Pen,Office Supplies,1,100,,Alice,Eve T.
+ORD2690,,NORTH,,office supplies,10,1500,,David,Alice W.
+ORD2691,02-05-2024,NORTH,Desk ,Office Supplies,10,1200,,Eve,John Doe
+ORD2692,18-04-2024,NORTH,Desk,office supplies,10,,,bob,jane smith
+ORD2693,01-06-2024,South,Chair,ELECTRONICS,2,,,,john doe
+ORD2694,12-02-2024,NORTH,Desk,Office Supplies,1,one hundred,,David,Eve T.
+ORD2695,30-06-2024,EAST,Pen,Furniture,ten,one hundred,,Charlie,John Doe
+ORD2696,28-01-2024,South,Monitor ,Office Supplies,,100,,Eve,john doe
+ORD2697,06-04-2024,North,Desk,furniture,5,250,,Alice,Eve T.
+ORD2698,23-02-2024,NORTH,Desk,Office Supplies,ten,,,David,Alice W.
+ORD2699,24-02-2024,EAST,Printer,furniture,1,100,,Charlie,john doe
+ORD2700,29-04-2024,West,Monitor,Electronics,,1500,,bob,Eve T.
+ORD2701,03-01-2024,east ,Notebook,furniture,ten,,,Alice,Alice W.
+ORD2702,07-01-2024,south ,Desk ,ELECTRONICS,,1500,,Alice,michael B.
+ORD2703,21-05-2024,EAST,Pen,ELECTRONICS,,,,Eve,Eve T.
+ORD2704,,West,,office supplies,2,,,bob,michael B.
+ORD2705,22-03-2024,South,Pen,ELECTRONICS,2,250,,Eve,Michael B.
+ORD2706,19-04-2024,EAST,Pen,Office Supplies,2,,,Alice,Alice W.
+ORD2707,09-01-2024,West,Desk,office supplies,,,,Bob,Eve T.
+ORD2708,30-03-2024,east ,Monitor ,Office Supplies,5,100,,Alice,John Doe
+ORD2709,18-04-2024,EAST,Chair,furniture,,1200,,Alice,Alice W.
+ORD2710,19-02-2024,South,Desk,furniture,1,100,,,Michael B.
+ORD2711,27-06-2024,EAST,Laptop,Office Supplies,ten,1500,,bob,Alice W.
+ORD2712,20-05-2024,south ,Printer,Furniture,,500,,Eve,Michael B.
+ORD2713,25-06-2024,EAST,Printer,Office Supplies,2,1200,,Eve,michael B.
+ORD2714,03-02-2024,NORTH,Notebook,ELECTRONICS,,1500,,David,jane smith
+ORD2715,12-02-2024,West,Chair,Electronics,2,100,,bob,jane smith
+ORD2716,22-05-2024,EAST,Pen,Furniture,20,250,,Bob,Eve T.
+ORD2717,16-06-2024,South,Printer,ELECTRONICS,20,500,,Eve,Michael B.
+ORD2718,04-05-2024,EAST,Chair,office supplies,5,,,bob,John Doe
+ORD2719,06-03-2024,West,Laptop,Office Supplies,,250,,Charlie,John Doe
+ORD2720,23-01-2024,east ,Chair,Electronics,2,1500,,Eve,Eve T.
+ORD2721,22-03-2024,EAST,Pen,Office Supplies,20,,,,Alice W.
+ORD2722,12-05-2024,West,Desk,Electronics,ten,one hundred,,bob,Michael B.
+ORD2723,31-01-2024,EAST,Pen,office supplies,,one hundred,,Eve,Alice W.
+ORD2724,04-05-2024,West,Desk ,Office Supplies,10,1200,,Alice,Alice W.
+ORD2725,16-01-2024,NORTH,Desk,Electronics,5,100,,Alice,john doe
+ORD2726,09-05-2024,east ,Chair,office supplies,5,1200,,Alice,Michael B.
+ORD2727,16-05-2024,West,Monitor,ELECTRONICS,,1200,,bob,Alice W.
+ORD2728,28-02-2024,south ,Notebook,Electronics,10,one hundred,,Charlie,Michael B.
+ORD2729,24-02-2024,North,Monitor,Electronics,,500,,bob,Michael B.
+ORD2730,12-02-2024,EAST,Laptop,Office Supplies,,1500,,David,Alice W.
+ORD2731,29-04-2024,NORTH,Monitor,Electronics,ten,,,Eve,Michael B.
+ORD2732,28-01-2024,South,Laptop,furniture,5,250,,David,Alice W.
+ORD2733,10-02-2024,EAST,Laptop,furniture,ten,one hundred,,David,michael B.
+ORD2734,24-05-2024,South,Desk,ELECTRONICS,10,,,Charlie,john doe
+ORD2735,04-04-2024,West,Notebook,Office Supplies,10,1200,,,Alice W.
+ORD2736,09-04-2024,EAST,Pen,Furniture,ten,,,Alice,john doe
+ORD2737,22-01-2024,EAST,Laptop,Office Supplies,,,,,jane smith
+ORD2738,14-03-2024,south ,Notebook,Electronics,20,1200,,,Alice W.
+ORD2739,09-04-2024,south ,Chair,furniture,,250,,,john doe
+ORD2740,08-05-2024,EAST,Desk,Electronics,20,500,,Bob,Michael B.
+ORD2741,21-06-2024,North,Printer,furniture,2,100,,Alice,Michael B.
+ORD2742,06-02-2024,South,Laptop,Electronics,1,100,,Bob,michael B.
+ORD2743,24-04-2024,south ,Monitor,ELECTRONICS,20,100,,bob,john doe
+ORD2744,24-03-2024,West,Monitor,office supplies,,1200,,bob,michael B.
+ORD2745,14-03-2024,NORTH,Monitor ,office supplies,20,250,,Charlie,John Doe
+ORD2746,23-06-2024,West,Chair,Furniture,,1200,,Eve,Alice W.
+ORD2747,04-01-2024,South,Pen,furniture,10,1200,,David,john doe
+ORD2748,24-05-2024,south ,Chair,Furniture,10,,,Alice,michael B.
+ORD2749,16-01-2024,south ,Pen,office supplies,2,1500,,Alice,John Doe
+ORD2750,29-03-2024,east ,Desk ,Furniture,20,500,,,jane smith
+ORD2751,28-01-2024,east ,Chair,furniture,,1200,,bob,john doe
+ORD2752,21-06-2024,east ,Monitor,office supplies,1,250,,Eve,Alice W.
+ORD2753,07-01-2024,east ,Monitor ,furniture,10,1200,,Eve,John Doe
+ORD2754,29-02-2024,West,Chair,Furniture,5,250,,bob,Eve T.
+ORD2755,31-01-2024,South,Notebook,furniture,10,100,,Charlie,John Doe
+ORD2756,17-02-2024,south ,Chair,Electronics,1,,,David,michael B.
+ORD2757,20-03-2024,West,Printer,Electronics,,100,,Charlie,jane smith
+ORD2758,21-04-2024,South,Monitor,Electronics,5,250,,David,Eve T.
+ORD2759,09-01-2024,NORTH,Notebook,furniture,,250,,Charlie,michael B.
+ORD2760,11-05-2024,NORTH,Notebook,Electronics,10,1500,,Alice,michael B.
+ORD2761,05-04-2024,EAST,Pen,Office Supplies,,250,,David,Alice W.
+ORD2762,21-02-2024,NORTH,Monitor ,office supplies,,500,,bob,jane smith
+ORD2763,22-03-2024,EAST,Desk,ELECTRONICS,1,250,,Charlie,michael B.
+ORD2764,12-05-2024,West,Notebook,Furniture,1,,,bob,Michael B.
+ORD2765,29-06-2024,South,Monitor,Electronics,,,,,john doe
+ORD2766,12-05-2024,EAST,Desk,ELECTRONICS,10,100,,Charlie,john doe
+ORD2767,26-04-2024,NORTH,Monitor,Office Supplies,20,500,,,jane smith
+ORD2768,05-01-2024,NORTH,Desk,ELECTRONICS,,500,,Eve,Eve T.
+ORD2769,01-03-2024,South,Pen,ELECTRONICS,ten,,,Alice,Alice W.
+ORD2770,17-06-2024,south ,Pen,furniture,1,one hundred,,Charlie,Michael B.
+ORD2771,11-01-2024,EAST,Desk ,office supplies,,1500,,Charlie,john doe
+ORD2772,07-06-2024,NORTH,Printer,Furniture,,one hundred,,Eve,jane smith
+ORD2773,05-06-2024,EAST,Monitor ,Electronics,1,500,,Alice,michael B.
+ORD2774,03-06-2024,South,Desk ,Electronics,5,,,David,Alice W.
+ORD2775,28-04-2024,South,Monitor ,ELECTRONICS,5,250,,Alice,jane smith
+ORD2776,16-06-2024,West,Printer,furniture,1,500,,Alice,John Doe
+ORD2777,23-05-2024,east ,Chair,ELECTRONICS,1,500,,Eve,Michael B.
+ORD2778,07-01-2024,south ,Laptop,Electronics,,1200,,Charlie,John Doe
+ORD2779,08-04-2024,EAST,Monitor ,furniture,2,,,Eve,michael B.
+ORD2780,26-06-2024,West,Monitor ,ELECTRONICS,5,100,,Charlie,john doe
+ORD2781,29-05-2024,West,Chair,Furniture,2,1200,,Charlie,michael B.
+ORD2782,02-01-2024,NORTH,Chair,office supplies,,1500,,Eve,John Doe
+ORD2783,04-01-2024,east ,Desk ,furniture,1,,,,John Doe
+ORD2784,26-02-2024,east ,Monitor,ELECTRONICS,5,one hundred,,Eve,jane smith
+ORD2785,04-01-2024,east ,Pen,furniture,1,,,bob,John Doe
+ORD2786,04-03-2024,South,Laptop,office supplies,,one hundred,,David,John Doe
+ORD2787,08-01-2024,North,Monitor ,Office Supplies,2,500,,Charlie,Michael B.
+ORD2788,16-03-2024,West,Pen,furniture,20,1200,,Charlie,john doe
+ORD2789,07-05-2024,West,Notebook,Furniture,,,,,michael B.
+ORD2790,16-05-2024,West,Printer,Office Supplies,5,250,,Charlie,Eve T.
+ORD2791,16-05-2024,east ,Printer,Office Supplies,1,1200,,Charlie,michael B.
+ORD2792,29-02-2024,North,Pen,furniture,,250,,Alice,Alice W.
+ORD2793,07-06-2024,south ,Notebook,furniture,,1500,,David,john doe
+ORD2794,23-02-2024,south ,Monitor ,ELECTRONICS,5,one hundred,,Bob,Eve T.
+ORD2795,02-02-2024,South,Monitor,Electronics,20,100,,,michael B.
+ORD2796,02-01-2024,West,Notebook,office supplies,20,1500,,bob,Eve T.
+ORD2797,29-05-2024,NORTH,Monitor,ELECTRONICS,,,,David,jane smith
+ORD2798,05-06-2024,South,Laptop,office supplies,10,1200,,,jane smith
+ORD2799,25-03-2024,West,Laptop,Electronics,,100,,David,John Doe
+ORD2800,04-04-2024,West,Pen,Electronics,20,one hundred,,Eve,Eve T.
+ORD2801,10-05-2024,south ,Pen,ELECTRONICS,ten,500,,Alice,Eve T.
+ORD2802,17-05-2024,EAST,Chair,Office Supplies,5,1500,,,john doe
+ORD2803,11-03-2024,North,Printer,Furniture,2,one hundred,,Charlie,Eve T.
+ORD2804,24-03-2024,West,Desk ,office supplies,5,,,Charlie,John Doe
+ORD2805,14-03-2024,West,Chair,Furniture,,250,,David,michael B.
+ORD2806,26-05-2024,West,Notebook,Office Supplies,,,,David,jane smith
+ORD2807,31-01-2024,east ,Monitor,office supplies,,100,,Bob,john doe
+ORD2808,15-02-2024,east ,Pen,Electronics,,1500,,Alice,jane smith
+ORD2809,29-06-2024,east ,Monitor ,furniture,2,100,,,john doe
+ORD2810,23-03-2024,east ,Monitor,ELECTRONICS,1,250,,,Alice W.
+ORD2811,06-06-2024,east ,Desk ,Office Supplies,20,1200,,Alice,John Doe
+ORD2812,01-02-2024,South,Monitor ,ELECTRONICS,,500,,Alice,michael B.
+ORD2813,17-05-2024,south ,Notebook,office supplies,20,1200,,Bob,John Doe
+ORD2814,12-02-2024,North,Monitor ,furniture,ten,,,David,Alice W.
+ORD2815,09-01-2024,South,Desk,Electronics,1,100,,Eve,michael B.
+ORD2816,28-05-2024,South,Chair,ELECTRONICS,,one hundred,,Charlie,Alice W.
+ORD2817,16-06-2024,EAST,Chair,ELECTRONICS,,100,,Alice,Eve T.
+ORD2818,27-01-2024,West,Notebook,furniture,5,250,,,Michael B.
+ORD2819,20-05-2024,east ,Notebook,Furniture,5,100,,David,Alice W.
+ORD2820,30-06-2024,east ,Chair,ELECTRONICS,1,250,,,Eve T.
+ORD2821,16-01-2024,North,Desk,Electronics,20,1200,,Alice,john doe
+ORD2822,27-05-2024,EAST,Pen,office supplies,1,one hundred,,David,michael B.
+ORD2823,05-06-2024,EAST,Desk ,Electronics,1,250,,David,Alice W.
+ORD2824,21-04-2024,south ,Monitor,Electronics,10,one hundred,,Bob,michael B.
+ORD2825,25-03-2024,South,Printer,furniture,,1500,,,john doe
+ORD2826,01-06-2024,east ,Desk,Electronics,2,,,Alice,john doe
+ORD2827,11-06-2024,South,Chair,Electronics,ten,100,,Charlie,john doe
+ORD2828,05-01-2024,east ,Chair,Electronics,ten,500,,,Eve T.
+ORD2829,18-01-2024,West,Monitor,Electronics,ten,,,Eve,Alice W.
+ORD2830,06-06-2024,South,Notebook,furniture,10,1200,,Eve,jane smith
+ORD2831,17-01-2024,South,Monitor ,office supplies,10,,,bob,Eve T.
+ORD2832,09-06-2024,EAST,Pen,furniture,5,one hundred,,bob,Alice W.
+ORD2833,18-06-2024,east ,Monitor ,furniture,10,one hundred,,Charlie,jane smith
+ORD2834,04-05-2024,NORTH,Laptop,ELECTRONICS,10,1500,,Alice,jane smith
+ORD2835,17-02-2024,West,Monitor,Furniture,1,,,Charlie,Eve T.
+ORD2836,19-01-2024,east ,Notebook,ELECTRONICS,ten,,,bob,jane smith
+ORD2837,23-01-2024,EAST,Desk,Electronics,2,250,,Charlie,Alice W.
+ORD2838,08-04-2024,NORTH,Laptop,furniture,10,100,,bob,john doe
+ORD2839,20-04-2024,EAST,Notebook,Office Supplies,1,1500,,Bob,michael B.
+ORD2840,29-02-2024,NORTH,Notebook,Office Supplies,ten,1200,,Eve,jane smith
+ORD2841,,North,,Furniture,ten,250,,Alice,jane smith
+ORD2842,20-04-2024,NORTH,Desk,Office Supplies,5,500,,David,jane smith
+ORD2843,07-05-2024,NORTH,Desk,office supplies,ten,1200,,,Eve T.
+ORD2844,15-06-2024,West,Monitor ,Furniture,2,100,,Charlie,michael B.
+ORD2845,01-03-2024,south ,Desk,ELECTRONICS,ten,250,,bob,Eve T.
+ORD2846,10-03-2024,North,Laptop,office supplies,,1200,,Bob,jane smith
+ORD2847,12-04-2024,south ,Notebook,office supplies,ten,500,,Charlie,michael B.
+ORD2848,02-06-2024,South,Monitor ,Furniture,,one hundred,,,Alice W.
+ORD2849,25-06-2024,North,Printer,Office Supplies,2,,,Charlie,Michael B.
+ORD2850,13-06-2024,West,Pen,office supplies,10,250,,David,michael B.
+ORD2851,29-01-2024,South,Chair,Electronics,10,,,,Eve T.
+ORD2852,24-01-2024,NORTH,Desk,Electronics,5,1200,,Eve,john doe
+ORD2853,22-01-2024,south ,Chair,Office Supplies,ten,,,Eve,Alice W.
+ORD2854,27-02-2024,South,Desk,Electronics,5,,,Eve,Eve T.
+ORD2855,15-06-2024,NORTH,Chair,Office Supplies,1,1500,,,John Doe
+ORD2856,06-06-2024,West,Chair,Electronics,2,,,Charlie,Michael B.
+ORD2857,22-05-2024,EAST,Monitor ,ELECTRONICS,1,1200,,Eve,michael B.
+ORD2858,21-05-2024,North,Monitor ,Office Supplies,5,100,,Alice,Eve T.
+ORD2859,03-06-2024,South,Notebook,office supplies,20,100,,David,jane smith
+ORD2860,18-01-2024,South,Monitor,furniture,ten,,,Alice,michael B.
+ORD2861,26-03-2024,south ,Monitor ,Office Supplies,1,500,,Eve,John Doe
+ORD2862,12-03-2024,NORTH,Monitor ,Electronics,20,250,,,Michael B.
+ORD2863,05-03-2024,NORTH,Pen,furniture,2,1200,,,Eve T.
+ORD2864,08-05-2024,EAST,Monitor,Electronics,,1200,,bob,jane smith
+ORD2865,05-05-2024,south ,Notebook,furniture,,100,,Charlie,michael B.
+ORD2866,06-05-2024,North,Desk ,Office Supplies,20,100,,Charlie,Eve T.
+ORD2867,13-02-2024,NORTH,Monitor,office supplies,ten,100,,bob,John Doe
+ORD2868,09-01-2024,North,Notebook,furniture,ten,,,Charlie,Eve T.
+ORD2869,04-03-2024,south ,Printer,Furniture,10,500,,bob,John Doe
+ORD2870,25-02-2024,NORTH,Printer,ELECTRONICS,,,,Charlie,Alice W.
+ORD2871,09-05-2024,North,Monitor,furniture,10,one hundred,,Charlie,John Doe
+ORD2872,20-05-2024,EAST,Monitor,ELECTRONICS,5,,,Eve,michael B.
+ORD2873,11-01-2024,NORTH,Laptop,ELECTRONICS,ten,100,,bob,Michael B.
+ORD2874,10-04-2024,NORTH,Notebook,Office Supplies,5,1200,,Bob,John Doe
+ORD2875,09-01-2024,South,Laptop,Office Supplies,5,500,,Alice,Michael B.
+ORD2876,11-04-2024,east ,Notebook,Office Supplies,,100,,David,michael B.
+ORD2877,21-01-2024,South,Printer,Office Supplies,ten,one hundred,,,michael B.
+ORD2878,10-04-2024,EAST,Pen,furniture,,1200,,bob,Eve T.
+ORD2879,29-01-2024,North,Monitor,furniture,2,one hundred,,David,michael B.
+ORD2880,05-03-2024,east ,Notebook,Electronics,,1200,,David,jane smith
+ORD2881,21-05-2024,east ,Desk,Furniture,,100,,Alice,michael B.
+ORD2882,25-01-2024,east ,Notebook,Office Supplies,,1500,,Charlie,michael B.
+ORD2883,26-03-2024,West,Laptop,ELECTRONICS,,500,,Alice,michael B.
+ORD2884,27-04-2024,EAST,Monitor,furniture,2,1200,,Alice,michael B.
+ORD2885,20-03-2024,EAST,Desk ,furniture,,,,David,John Doe
+ORD2886,01-01-2024,West,Desk,ELECTRONICS,2,,,David,John Doe
+ORD2887,25-03-2024,south ,Pen,ELECTRONICS,,250,,David,michael B.
+ORD2888,09-06-2024,EAST,Monitor ,office supplies,1,500,,Eve,John Doe
+ORD2889,26-01-2024,North,Desk ,Furniture,,,,,Eve T.
+ORD2890,22-03-2024,West,Pen,Office Supplies,10,100,,Eve,Eve T.
+ORD2891,17-04-2024,North,Printer,Furniture,,one hundred,,David,jane smith
+ORD2892,20-05-2024,West,Monitor,Furniture,1,,,bob,John Doe
+ORD2893,13-06-2024,South,Chair,ELECTRONICS,20,500,,Eve,jane smith
+ORD2894,07-01-2024,south ,Desk,Office Supplies,1,1500,,,jane smith
+ORD2895,01-05-2024,North,Monitor ,office supplies,,500,,Alice,john doe
+ORD2896,,south ,,office supplies,,100,,Alice,John Doe
+ORD2897,31-01-2024,EAST,Laptop,Office Supplies,1,,,David,john doe
+ORD2898,11-05-2024,NORTH,Monitor,office supplies,,250,,Alice,Michael B.
+ORD2899,19-03-2024,EAST,Desk ,Electronics,ten,1500,,,Eve T.
+ORD2900,26-01-2024,West,Printer,Furniture,ten,one hundred,,Alice,Michael B.
+ORD2901,01-04-2024,South,Notebook,furniture,5,,,David,jane smith
+ORD2902,07-03-2024,West,Printer,ELECTRONICS,1,1200,,Bob,michael B.
+ORD2903,03-01-2024,east ,Notebook,Electronics,10,100,,Eve,michael B.
+ORD2904,03-03-2024,South,Monitor,office supplies,ten,250,,bob,jane smith
+ORD2905,06-05-2024,North,Desk ,furniture,5,1200,,Alice,michael B.
+ORD2906,13-04-2024,south ,Monitor,Furniture,,,,David,john doe
+ORD2907,14-06-2024,east ,Printer,Electronics,ten,100,,Alice,michael B.
+ORD2908,27-06-2024,east ,Pen,furniture,1,100,,Eve,jane smith
+ORD2909,24-01-2024,EAST,Monitor,Office Supplies,1,100,,Alice,Eve T.
+ORD2910,02-02-2024,east ,Monitor ,Office Supplies,5,,,,michael B.
+ORD2911,21-02-2024,south ,Printer,Electronics,,one hundred,,Bob,john doe
+ORD2912,28-04-2024,EAST,Pen,office supplies,2,250,,Alice,jane smith
+ORD2913,19-02-2024,West,Monitor ,Electronics,20,,,Eve,John Doe
+ORD2914,10-06-2024,South,Chair,Electronics,2,100,,,Alice W.
+ORD2915,28-01-2024,NORTH,Monitor ,Office Supplies,,one hundred,,Alice,Alice W.
+ORD2916,03-02-2024,east ,Desk,furniture,5,1200,,David,jane smith
+ORD2917,24-01-2024,North,Notebook,Office Supplies,ten,100,,Eve,michael B.
+ORD2918,09-01-2024,east ,Printer,furniture,5,100,,Bob,john doe
+ORD2919,31-03-2024,EAST,Laptop,Electronics,20,1500,,Alice,michael B.
+ORD2920,10-05-2024,West,Monitor,Furniture,10,500,,Bob,jane smith
+ORD2921,29-04-2024,South,Desk,Furniture,1,500,,Charlie,Michael B.
+ORD2922,20-05-2024,South,Monitor,Electronics,ten,,,Charlie,jane smith
+ORD2923,09-04-2024,South,Notebook,furniture,ten,100,,bob,jane smith
+ORD2924,30-06-2024,south ,Monitor ,office supplies,5,1200,,Alice,Michael B.
+ORD2925,21-01-2024,east ,Printer,Electronics,ten,1500,,Bob,John Doe
+ORD2926,08-02-2024,east ,Printer,ELECTRONICS,5,1500,,Eve,michael B.
+ORD2927,05-04-2024,NORTH,Monitor,Electronics,,250,,Charlie,John Doe
+ORD2928,23-01-2024,West,Printer,Furniture,10,1200,,,john doe
+ORD2929,17-04-2024,West,Printer,furniture,5,one hundred,,,John Doe
+ORD2930,02-03-2024,south ,Desk ,office supplies,ten,500,,David,Alice W.
+ORD2931,11-02-2024,West,Notebook,Furniture,,250,,bob,Eve T.
+ORD2932,27-01-2024,east ,Desk,office supplies,20,,,Eve,michael B.
+ORD2933,05-02-2024,east ,Monitor,furniture,5,500,,,Michael B.
+ORD2934,02-05-2024,NORTH,Printer,furniture,,250,,Eve,jane smith
+ORD2935,11-04-2024,EAST,Notebook,furniture,2,,,David,michael B.
+ORD2936,02-05-2024,EAST,Desk,Office Supplies,ten,1500,,,Michael B.
+ORD2937,23-04-2024,North,Laptop,ELECTRONICS,20,,,Bob,Alice W.
+ORD2938,04-01-2024,West,Pen,Office Supplies,,,,bob,Eve T.
+ORD2939,05-03-2024,South,Printer,Office Supplies,,1500,,Bob,Alice W.
+ORD2940,03-06-2024,South,Desk,ELECTRONICS,,1500,,Alice,Eve T.
+ORD2941,18-05-2024,EAST,Printer,Office Supplies,5,1500,,Charlie,Alice W.
+ORD2942,10-06-2024,North,Desk,furniture,2,100,,Alice,michael B.
+ORD2943,01-04-2024,south ,Monitor,office supplies,,,,bob,Michael B.
+ORD2944,08-04-2024,West,Notebook,Furniture,5,one hundred,,Alice,michael B.
+ORD2945,17-03-2024,EAST,Desk ,furniture,5,,,David,Eve T.
+ORD2946,09-01-2024,North,Chair,office supplies,ten,250,,bob,Eve T.
+ORD2947,06-01-2024,NORTH,Desk ,Office Supplies,1,one hundred,,,michael B.
+ORD2948,21-03-2024,NORTH,Desk,Furniture,,100,,Eve,jane smith
+ORD2949,,EAST,,ELECTRONICS,20,,,Eve,Alice W.
+ORD2950,02-06-2024,West,Desk ,furniture,ten,,,Alice,Michael B.
+ORD2951,01-06-2024,south ,Printer,office supplies,,100,,Alice,Michael B.
+ORD2952,30-03-2024,EAST,Desk ,ELECTRONICS,20,,,,michael B.
+ORD2953,09-02-2024,North,Pen,ELECTRONICS,2,,,Alice,michael B.
+ORD2954,20-03-2024,North,Chair,furniture,,250,,Eve,Alice W.
+ORD2955,02-04-2024,south ,Chair,furniture,,,,Alice,jane smith
+ORD2956,28-01-2024,South,Desk,office supplies,ten,1500,,Bob,john doe
+ORD2957,13-03-2024,South,Monitor ,Electronics,,100,,Bob,Alice W.
+ORD2958,26-01-2024,North,Chair,Furniture,5,500,,bob,John Doe
+ORD2959,05-06-2024,West,Desk ,office supplies,,250,,Charlie,jane smith
+ORD2960,30-01-2024,east ,Printer,office supplies,10,,,David,michael B.
+ORD2961,27-06-2024,EAST,Pen,furniture,2,100,,David,Alice W.
+ORD2962,03-03-2024,South,Desk ,ELECTRONICS,ten,one hundred,,David,john doe
+ORD2963,29-03-2024,EAST,Notebook,office supplies,2,1500,,Eve,Michael B.
+ORD2964,06-03-2024,West,Chair,Furniture,10,1200,,Bob,john doe
+ORD2965,12-01-2024,NORTH,Monitor ,ELECTRONICS,1,1500,,David,michael B.
+ORD2966,11-03-2024,south ,Monitor ,ELECTRONICS,1,1200,,bob,Alice W.
+ORD2967,29-02-2024,West,Notebook,Furniture,5,1200,,Bob,Alice W.
+ORD2968,27-01-2024,South,Notebook,Furniture,2,1500,,,Alice W.
+ORD2969,14-06-2024,EAST,Monitor ,Furniture,2,1500,,Charlie,michael B.
+ORD2970,21-01-2024,West,Monitor,Electronics,,500,,Bob,Alice W.
+ORD2971,07-04-2024,South,Desk ,Furniture,1,100,,David,john doe
+ORD2972,,West,,Electronics,5,,,Alice,michael B.
+ORD2973,17-06-2024,NORTH,Printer,Electronics,1,500,,Alice,john doe
+ORD2974,21-03-2024,North,Desk,ELECTRONICS,2,1500,,,john doe
+ORD2975,01-02-2024,NORTH,Monitor ,furniture,2,1500,,Alice,Eve T.
+ORD2976,29-05-2024,east ,Desk ,ELECTRONICS,,250,,Bob,jane smith
+ORD2977,11-01-2024,South,Laptop,Electronics,20,,,Bob,michael B.
+ORD2978,07-02-2024,North,Monitor ,ELECTRONICS,,1200,,Eve,Alice W.
+ORD2979,11-03-2024,EAST,Printer,Office Supplies,2,one hundred,,bob,michael B.
+ORD2980,09-06-2024,east ,Notebook,furniture,ten,one hundred,,bob,john doe
+ORD2981,10-01-2024,NORTH,Notebook,office supplies,5,500,,bob,john doe
+ORD2982,03-05-2024,south ,Desk ,ELECTRONICS,,,,Charlie,Eve T.
+ORD2983,26-05-2024,NORTH,Notebook,Office Supplies,10,500,,Bob,Eve T.
+ORD2984,26-05-2024,North,Pen,ELECTRONICS,,100,,Alice,Michael B.
+ORD2985,26-05-2024,North,Printer,office supplies,ten,,,David,Eve T.
+ORD2986,16-05-2024,West,Notebook,office supplies,1,250,,Eve,jane smith
+ORD2987,22-05-2024,south ,Desk,Furniture,ten,,,Eve,jane smith
+ORD2988,25-01-2024,south ,Desk ,Furniture,20,,,Charlie,John Doe
+ORD2989,01-05-2024,east ,Notebook,Furniture,20,,,,Eve T.
+ORD2990,31-01-2024,EAST,Printer,Office Supplies,ten,250,,David,Michael B.
+ORD2991,04-03-2024,North,Pen,ELECTRONICS,ten,250,,,jane smith
+ORD2992,06-03-2024,North,Chair,Office Supplies,,,,David,Eve T.
+ORD2993,19-05-2024,south ,Monitor,Furniture,ten,100,,Eve,Alice W.
+ORD2994,20-03-2024,NORTH,Monitor ,ELECTRONICS,ten,250,,Charlie,michael B.
+ORD2995,11-06-2024,NORTH,Chair,Furniture,20,one hundred,,Eve,Eve T.
+ORD2996,17-06-2024,east ,Desk,Office Supplies,ten,,,bob,jane smith
+ORD2997,16-04-2024,North,Chair,ELECTRONICS,,,,David,john doe
+ORD2998,26-05-2024,south ,Monitor ,ELECTRONICS,,500,,Alice,jane smith
+ORD2999,25-05-2024,North,Laptop,office supplies,1,,,Bob,john doe
+ORD3000,23-05-2024,North,Desk ,Electronics,5,250,,Charlie,Michael B.
+ORD3001,15-01-2024,North,Monitor,Furniture,ten,1200,,Bob,jane smith
+ORD3002,09-02-2024,EAST,Pen,office supplies,10,,,Charlie,Eve T.
+ORD3003,08-01-2024,EAST,Pen,furniture,ten,500,,Alice,jane smith
+ORD3004,02-03-2024,West,Desk ,office supplies,5,,,David,Eve T.
+ORD3005,13-02-2024,West,Monitor,office supplies,10,1200,,David,john doe
+ORD3006,15-01-2024,south ,Notebook,ELECTRONICS,10,1500,,,jane smith
+ORD3007,14-05-2024,EAST,Pen,office supplies,10,100,,David,john doe
+ORD3008,28-03-2024,EAST,Desk,furniture,10,one hundred,,,michael B.
+ORD3009,28-06-2024,North,Desk,Electronics,2,500,,David,jane smith
+ORD3010,09-05-2024,south ,Printer,office supplies,20,100,,Charlie,michael B.
+ORD3011,17-06-2024,West,Desk ,furniture,2,,,Charlie,john doe
+ORD3012,22-05-2024,South,Monitor ,furniture,,1200,,,jane smith
+ORD3013,14-04-2024,south ,Laptop,office supplies,20,1500,,Eve,John Doe
+ORD3014,28-04-2024,south ,Desk ,ELECTRONICS,,100,,Alice,john doe
+ORD3015,24-01-2024,NORTH,Desk,Office Supplies,1,,,Bob,jane smith
+ORD3016,31-03-2024,West,Laptop,furniture,ten,one hundred,,bob,John Doe
+ORD3017,16-05-2024,east ,Pen,ELECTRONICS,ten,250,,Bob,Alice W.
+ORD3018,12-04-2024,east ,Laptop,Furniture,ten,1500,,,michael B.
+ORD3019,02-02-2024,EAST,Chair,furniture,10,,,bob,john doe
+ORD3020,20-03-2024,West,Printer,furniture,20,500,,Eve,Eve T.
+ORD3021,17-04-2024,east ,Pen,office supplies,20,500,,,michael B.
+ORD3022,21-06-2024,EAST,Laptop,furniture,,100,,Bob,john doe
+ORD3023,18-03-2024,North,Monitor ,ELECTRONICS,,,,David,Michael B.
+ORD3024,01-05-2024,South,Laptop,Office Supplies,,1200,,Charlie,john doe
+ORD3025,27-06-2024,West,Monitor ,Electronics,20,250,,bob,John Doe
+ORD3026,,NORTH,,ELECTRONICS,,1500,,Charlie,John Doe
+ORD3027,22-06-2024,South,Pen,ELECTRONICS,10,100,,Alice,Alice W.
+ORD3028,22-06-2024,North,Laptop,office supplies,,250,,Charlie,Eve T.
+ORD3029,20-03-2024,east ,Monitor,Furniture,20,1200,,Alice,Alice W.
+ORD3030,13-01-2024,South,Printer,ELECTRONICS,2,,,David,john doe
+ORD3031,08-06-2024,south ,Laptop,Office Supplies,20,250,,bob,Eve T.
+ORD3032,17-04-2024,east ,Pen,Electronics,1,100,,Charlie,jane smith
+ORD3033,24-03-2024,South,Laptop,Office Supplies,5,500,,David,Michael B.
+ORD3034,14-01-2024,NORTH,Notebook,Furniture,1,250,,Bob,jane smith
+ORD3035,15-06-2024,North,Monitor,Furniture,,,,Charlie,michael B.
+ORD3036,09-01-2024,EAST,Desk ,ELECTRONICS,,100,,,jane smith
+ORD3037,19-06-2024,east ,Pen,Electronics,20,one hundred,,Alice,Alice W.
+ORD3038,13-03-2024,South,Notebook,office supplies,2,,,bob,Alice W.
+ORD3039,27-02-2024,West,Monitor ,Furniture,ten,one hundred,,,Eve T.
+ORD3040,05-06-2024,EAST,Monitor ,office supplies,1,1200,,David,Eve T.
+ORD3041,17-03-2024,West,Laptop,office supplies,ten,,,bob,Eve T.
+ORD3042,28-04-2024,east ,Monitor ,office supplies,5,one hundred,,David,Alice W.
+ORD3043,06-02-2024,NORTH,Pen,furniture,5,500,,Alice,Michael B.
+ORD3044,04-04-2024,east ,Desk,ELECTRONICS,1,1500,,,Alice W.
+ORD3045,23-04-2024,North,Pen,Electronics,1,500,,bob,Alice W.
+ORD3046,01-04-2024,North,Monitor ,office supplies,1,,,Alice,Michael B.
+ORD3047,02-03-2024,south ,Printer,office supplies,1,1200,,Charlie,john doe
+ORD3048,02-05-2024,South,Desk,office supplies,10,1200,,,Alice W.
+ORD3049,15-05-2024,EAST,Desk,office supplies,,1500,,Charlie,Eve T.
+ORD3050,12-02-2024,east ,Monitor,office supplies,2,,,,Eve T.
+ORD3051,04-03-2024,South,Laptop,office supplies,20,,,Alice,Alice W.
+ORD3052,20-06-2024,South,Pen,Electronics,1,,,Alice,john doe
+ORD3053,02-02-2024,NORTH,Desk ,Electronics,1,250,,Eve,Michael B.
+ORD3054,14-06-2024,south ,Monitor,Office Supplies,20,1200,,,michael B.
+ORD3055,28-04-2024,east ,Monitor ,Electronics,10,1500,,Eve,Eve T.
+ORD3056,26-05-2024,South,Monitor ,Furniture,5,,,Eve,John Doe
+ORD3057,29-03-2024,South,Monitor ,ELECTRONICS,1,1500,,,john doe
+ORD3058,01-04-2024,south ,Desk ,office supplies,2,250,,Alice,Michael B.
+ORD3059,16-06-2024,south ,Pen,Furniture,1,100,,Eve,michael B.
+ORD3060,25-05-2024,EAST,Monitor,Electronics,10,one hundred,,,jane smith
+ORD3061,24-02-2024,east ,Pen,office supplies,5,250,,David,Alice W.
+ORD3062,,south ,,Office Supplies,1,1500,,David,Alice W.
+ORD3063,01-04-2024,West,Notebook,Electronics,20,500,,Alice,john doe
+ORD3064,19-04-2024,EAST,Chair,Office Supplies,2,100,,Alice,jane smith
+ORD3065,28-06-2024,South,Notebook,Office Supplies,2,1500,,Eve,John Doe
+ORD3066,27-02-2024,east ,Desk ,ELECTRONICS,,,,bob,Eve T.
+ORD3067,12-06-2024,EAST,Printer,furniture,ten,250,,bob,john doe
+ORD3068,17-04-2024,EAST,Notebook,Furniture,2,,,David,Michael B.
+ORD3069,22-05-2024,EAST,Laptop,office supplies,2,500,,Alice,michael B.
+ORD3070,23-05-2024,North,Chair,ELECTRONICS,1,250,,Bob,Michael B.
+ORD3071,05-02-2024,NORTH,Notebook,furniture,2,,,,jane smith
+ORD3072,11-05-2024,east ,Pen,Furniture,1,1200,,,john doe
+ORD3073,11-04-2024,South,Monitor ,ELECTRONICS,,,,Alice,john doe
+ORD3074,18-02-2024,West,Monitor,office supplies,,1500,,bob,jane smith
+ORD3075,07-06-2024,EAST,Monitor,office supplies,,100,,David,Alice W.
+ORD3076,28-02-2024,North,Notebook,office supplies,,one hundred,,Eve,Alice W.
+ORD3077,29-06-2024,south ,Laptop,ELECTRONICS,2,one hundred,,Charlie,John Doe
+ORD3078,01-01-2024,EAST,Monitor,office supplies,2,,,Eve,michael B.
+ORD3079,04-06-2024,NORTH,Desk,furniture,20,,,bob,john doe
+ORD3080,28-02-2024,West,Desk,Electronics,,1200,,Charlie,michael B.
+ORD3081,09-05-2024,South,Monitor ,office supplies,5,100,,bob,Michael B.
+ORD3082,20-04-2024,West,Monitor,ELECTRONICS,5,,,bob,Michael B.
+ORD3083,17-01-2024,east ,Desk,Electronics,,100,,David,John Doe
+ORD3084,01-01-2024,NORTH,Desk ,Furniture,20,,,bob,Eve T.
+ORD3085,23-03-2024,West,Chair,furniture,20,100,,David,Eve T.
+ORD3086,11-03-2024,North,Pen,Electronics,ten,100,,,john doe
+ORD3087,05-04-2024,South,Notebook,office supplies,10,1500,,Alice,jane smith
+ORD3088,20-06-2024,NORTH,Desk ,furniture,10,250,,David,John Doe
+ORD3089,27-05-2024,NORTH,Printer,office supplies,,250,,Charlie,Eve T.
+ORD3090,18-06-2024,South,Desk,Electronics,1,100,,Alice,jane smith
+ORD3091,20-02-2024,EAST,Monitor,Furniture,10,,,Bob,Alice W.
+ORD3092,01-02-2024,NORTH,Desk,Office Supplies,ten,250,,,Alice W.
+ORD3093,12-06-2024,West,Pen,ELECTRONICS,20,1500,,Eve,michael B.
+ORD3094,15-02-2024,South,Monitor,Furniture,1,1200,,Bob,Eve T.
+ORD3095,08-05-2024,North,Printer,Electronics,1,250,,bob,Michael B.
+ORD3096,08-05-2024,West,Pen,Office Supplies,10,250,,bob,Michael B.
+ORD3097,18-02-2024,NORTH,Monitor ,office supplies,2,1500,,David,michael B.
+ORD3098,12-05-2024,West,Desk ,office supplies,ten,1500,,bob,john doe
+ORD3099,,North,,Furniture,2,,,Alice,Alice W.
+ORD3100,06-05-2024,West,Chair,Furniture,2,,,Alice,john doe
+ORD3101,18-02-2024,EAST,Pen,furniture,20,1500,,David,Michael B.
+ORD3102,12-05-2024,NORTH,Monitor ,Furniture,20,one hundred,,Charlie,michael B.
+ORD3103,13-02-2024,east ,Chair,Furniture,ten,,,bob,michael B.
+ORD3104,04-02-2024,NORTH,Monitor,Office Supplies,20,500,,Charlie,Michael B.
+ORD3105,05-05-2024,South,Notebook,office supplies,5,250,,Charlie,John Doe
+ORD3106,02-05-2024,NORTH,Desk,Electronics,5,1200,,Bob,michael B.
+ORD3107,04-01-2024,south ,Laptop,Furniture,10,,,Alice,john doe
+ORD3108,08-06-2024,EAST,Pen,office supplies,,100,,Bob,Eve T.
+ORD3109,06-02-2024,South,Pen,Office Supplies,,,,Bob,John Doe
+ORD3110,04-04-2024,West,Laptop,Electronics,ten,,,Charlie,John Doe
+ORD3111,09-05-2024,South,Monitor ,ELECTRONICS,5,one hundred,,,John Doe
+ORD3112,09-06-2024,south ,Desk,furniture,,1500,,Charlie,jane smith
+ORD3113,20-05-2024,NORTH,Printer,ELECTRONICS,,250,,Bob,Michael B.
+ORD3114,10-02-2024,east ,Monitor ,ELECTRONICS,,1200,,,Eve T.
+ORD3115,26-01-2024,east ,Monitor,furniture,ten,500,,,michael B.
+ORD3116,27-03-2024,EAST,Monitor ,Office Supplies,,100,,Charlie,Alice W.
+ORD3117,09-04-2024,South,Desk ,ELECTRONICS,10,,,Eve,Michael B.
+ORD3118,,West,,Electronics,10,1500,,Alice,michael B.
+ORD3119,10-02-2024,south ,Laptop,Furniture,1,500,,Charlie,jane smith
+ORD3120,05-05-2024,south ,Chair,office supplies,,,,Charlie,Eve T.
+ORD3121,01-06-2024,east ,Pen,Office Supplies,,500,,David,jane smith
+ORD3122,21-06-2024,EAST,Laptop,Electronics,5,250,,David,Alice W.
+ORD3123,09-03-2024,east ,Printer,Office Supplies,,100,,Bob,john doe
+ORD3124,13-06-2024,east ,Monitor,Office Supplies,20,one hundred,,Eve,Michael B.
+ORD3125,09-04-2024,south ,Monitor ,furniture,ten,,,Bob,Michael B.
+ORD3126,25-06-2024,east ,Desk ,ELECTRONICS,1,one hundred,,Alice,jane smith
+ORD3127,07-01-2024,North,Pen,ELECTRONICS,ten,,,bob,Michael B.
+ORD3128,29-05-2024,east ,Pen,Electronics,2,500,,Bob,Alice W.
+ORD3129,10-02-2024,EAST,Monitor,office supplies,,,,Alice,john doe
+ORD3130,13-03-2024,east ,Monitor,ELECTRONICS,1,1200,,Alice,Alice W.
+ORD3131,23-06-2024,NORTH,Notebook,Office Supplies,ten,one hundred,,Bob,Eve T.
+ORD3132,22-02-2024,EAST,Laptop,Office Supplies,10,1200,,Bob,michael B.
+ORD3133,04-01-2024,North,Monitor ,office supplies,20,one hundred,,,Michael B.
+ORD3134,07-01-2024,EAST,Chair,Office Supplies,2,500,,Bob,michael B.
+ORD3135,30-04-2024,NORTH,Desk,furniture,10,100,,Alice,John Doe
+ORD3136,29-05-2024,South,Monitor ,office supplies,1,250,,,Alice W.
+ORD3137,02-06-2024,West,Monitor,Electronics,2,500,,David,michael B.
+ORD3138,,West,,furniture,1,,,,Alice W.
+ORD3139,23-05-2024,North,Notebook,Furniture,1,,,,John Doe
+ORD3140,22-04-2024,EAST,Printer,furniture,1,1200,,Alice,Michael B.
+ORD3141,22-01-2024,West,Pen,office supplies,,100,,Bob,Alice W.
+ORD3142,05-03-2024,EAST,Laptop,ELECTRONICS,20,,,David,John Doe
+ORD3143,09-03-2024,South,Monitor,furniture,,1500,,David,Alice W.
+ORD3144,05-05-2024,south ,Desk,ELECTRONICS,ten,one hundred,,Bob,Michael B.
+ORD3145,04-05-2024,NORTH,Pen,ELECTRONICS,10,,,bob,john doe
+ORD3146,05-02-2024,east ,Monitor,Furniture,1,,,bob,michael B.
+ORD3147,26-05-2024,NORTH,Pen,office supplies,5,1500,,Eve,michael B.
+ORD3148,19-05-2024,EAST,Chair,ELECTRONICS,,1500,,Eve,jane smith
+ORD3149,21-03-2024,east ,Printer,Electronics,10,100,,Alice,John Doe
+ORD3150,31-03-2024,West,Desk,Electronics,,,,,John Doe
+ORD3151,28-06-2024,North,Desk ,furniture,5,1500,,Charlie,Michael B.
+ORD3152,05-02-2024,West,Desk ,Electronics,ten,1200,,Eve,Alice W.
+ORD3153,31-05-2024,West,Monitor,ELECTRONICS,5,500,,David,Michael B.
+ORD3154,10-06-2024,south ,Desk ,ELECTRONICS,2,500,,,michael B.
+ORD3155,28-04-2024,South,Notebook,Office Supplies,1,250,,Alice,John Doe
+ORD3156,23-01-2024,North,Monitor,Electronics,ten,,,Eve,Alice W.
+ORD3157,30-05-2024,EAST,Monitor ,ELECTRONICS,,100,,David,Alice W.
+ORD3158,08-01-2024,NORTH,Notebook,Furniture,10,1200,,bob,Michael B.
+ORD3159,22-04-2024,North,Desk,office supplies,2,1200,,Alice,michael B.
+ORD3160,05-03-2024,east ,Notebook,ELECTRONICS,10,1500,,bob,jane smith
+ORD3161,19-04-2024,EAST,Printer,Furniture,1,500,,,John Doe
+ORD3162,31-03-2024,West,Chair,Furniture,20,1500,,Bob,jane smith
+ORD3163,20-04-2024,West,Notebook,Electronics,ten,100,,Eve,Alice W.
+ORD3164,26-04-2024,West,Desk ,Office Supplies,ten,1500,,bob,jane smith
+ORD3165,01-05-2024,EAST,Printer,Furniture,10,500,,Eve,John Doe
+ORD3166,21-06-2024,south ,Notebook,office supplies,,,,Bob,michael B.
+ORD3167,30-05-2024,NORTH,Printer,Office Supplies,,1500,,David,Michael B.
+ORD3168,28-03-2024,EAST,Chair,Electronics,20,250,,,Alice W.
+ORD3169,28-03-2024,east ,Printer,furniture,2,100,,David,jane smith
+ORD3170,11-06-2024,NORTH,Monitor,office supplies,5,500,,,jane smith
+ORD3171,07-01-2024,south ,Desk ,ELECTRONICS,,500,,David,jane smith
+ORD3172,21-05-2024,south ,Laptop,Office Supplies,ten,250,,bob,jane smith
+ORD3173,24-04-2024,south ,Chair,Furniture,ten,1500,,Alice,Michael B.
+ORD3174,10-06-2024,NORTH,Desk ,Office Supplies,,100,,,John Doe
+ORD3175,25-06-2024,EAST,Monitor ,furniture,,1500,,David,Alice W.
+ORD3176,05-03-2024,east ,Desk ,Office Supplies,20,one hundred,,,Alice W.
+ORD3177,22-01-2024,south ,Printer,Office Supplies,1,1200,,David,John Doe
+ORD3178,11-03-2024,West,Chair,office supplies,20,1200,,,jane smith
+ORD3179,08-01-2024,south ,Desk,office supplies,,100,,Charlie,john doe
+ORD3180,21-02-2024,south ,Monitor ,Furniture,5,500,,David,john doe
+ORD3181,02-03-2024,South,Monitor ,Furniture,ten,1500,,bob,Alice W.
+ORD3182,30-04-2024,east ,Monitor,Electronics,5,1500,,Alice,Alice W.
+ORD3183,03-04-2024,NORTH,Notebook,office supplies,,1500,,Alice,Michael B.
+ORD3184,29-01-2024,South,Laptop,Office Supplies,ten,,,,jane smith
+ORD3185,26-05-2024,south ,Monitor ,office supplies,,1200,,Charlie,Alice W.
+ORD3186,19-03-2024,North,Notebook,office supplies,ten,1200,,Eve,John Doe
+ORD3187,25-01-2024,EAST,Notebook,furniture,10,500,,David,michael B.
+ORD3188,13-04-2024,West,Chair,office supplies,,1500,,bob,Alice W.
+ORD3189,17-06-2024,NORTH,Monitor ,ELECTRONICS,1,1500,,Eve,John Doe
+ORD3190,05-04-2024,south ,Laptop,office supplies,2,one hundred,,David,Alice W.
+ORD3191,29-01-2024,south ,Desk ,furniture,,250,,,john doe
+ORD3192,05-02-2024,EAST,Pen,office supplies,20,250,,David,Alice W.
+ORD3193,31-01-2024,east ,Monitor,Office Supplies,20,,,Eve,Alice W.
+ORD3194,02-06-2024,West,Monitor,furniture,20,,,Alice,john doe
+ORD3195,12-05-2024,West,Laptop,Furniture,20,1500,,David,Michael B.
+ORD3196,30-06-2024,North,Pen,Office Supplies,,1500,,David,michael B.
+ORD3197,03-06-2024,south ,Monitor,Electronics,2,,,Eve,Alice W.
+ORD3198,08-03-2024,EAST,Chair,Office Supplies,2,one hundred,,,Alice W.
+ORD3199,16-02-2024,North,Printer,ELECTRONICS,2,1500,,Eve,Eve T.
+ORD2898,11-05-2024,NORTH,Monitor,office supplies,,250,,Alice,Michael B.
+ORD3062,,south ,,Office Supplies,1,1500,,David,Alice W.
+ORD2187,14-06-2024,South,Chair,Furniture,1,100,,Alice,jane smith
+ORD2298,09-01-2024,North,Monitor,office supplies,10,500,,bob,Michael B.
+ORD2237,10-05-2024,NORTH,Monitor ,Electronics,ten,one hundred,,Bob,Eve T.
+ORD2481,16-06-2024,NORTH,Notebook,Electronics,10,250,,bob,john doe
+ORD2240,14-01-2024,EAST,Notebook,Furniture,5,,,Alice,michael B.
+ORD2277,22-04-2024,North,Monitor,Furniture,5,500,,Charlie,jane smith
+ORD2415,17-05-2024,South,Desk,Furniture,,250,,Charlie,Alice W.
+ORD2705,22-03-2024,South,Pen,ELECTRONICS,2,250,,Eve,Michael B.
+ORD2370,28-03-2024,east ,Pen,Office Supplies,,1200,,Bob,Alice W.
+ORD2331,22-03-2024,NORTH,Monitor,office supplies,1,,,Eve,Michael B.
+ORD2520,05-02-2024,EAST,Monitor,office supplies,ten,250,,Bob,Alice W.
+ORD2893,13-06-2024,South,Chair,ELECTRONICS,20,500,,Eve,jane smith
+ORD2636,,EAST,,Office Supplies,,250,,Charlie,John Doe
+ORD2497,15-02-2024,south ,Desk ,Furniture,5,,,Charlie,Michael B.
+ORD2210,10-04-2024,South,Notebook,furniture,2,1200,,,John Doe
+ORD2049,16-06-2024,South,Laptop,Electronics,1,1200,,Bob,John Doe
+ORD2831,17-01-2024,South,Monitor ,office supplies,10,,,bob,Eve T.
+ORD2076,17-05-2024,east ,Monitor,Furniture,,one hundred,,Alice,John Doe
